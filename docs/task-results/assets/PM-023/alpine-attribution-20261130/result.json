@@ -1,0 +1,23 @@
+{
+  "task": "PM-023-ALPATTR",
+  "date": "2026-11-30",
+  "local_result": "PASS",
+  "evidence_archive_bytes": 299717,
+  "evidence_archive_sha256": "2a9f69da4288825129ec3b7d20866ee806bc9a6af500c6932c4513bcb9e3019c",
+  "evidence_files": 83,
+  "packages_reviewed": 4,
+  "package_attribution_gaps_remaining": 4,
+  "scoped_notice_files": ["etc/protocols", "etc/services"],
+  "public_inputs_replayed": 76,
+  "windows_offline": "PASS",
+  "linux_offline_no_network": "PASS",
+  "immutable_image_probe": "PASS",
+  "new_tests": 35,
+  "focused_tests_passed": 89,
+  "ruff": "PASS",
+  "ruff_format_files": 133,
+  "mypy_files": 133,
+  "runtime_changed": false,
+  "historical_kits_changed": false,
+  "ci": "pending"
+}

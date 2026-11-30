@@ -1,5 +1,10 @@
 # MarkeTOB third-party notices
 
+30 November 2026: [additional Alpine attribution review](third_party/alpine-attribution-schema-20261109/README.md)
+preserves exact netbase 6.4 copyright for two files in alpine-baselayout-data.
+It supplements, without replacing, the historical snapshots below. Four
+package-level attribution gaps remain open; no package-wide clearance is claimed.
+
 Snapshot of the Linux amd64 pilot images tagged `68958f1`, collected on
 3 November 2026. API also supplies maintenance and migration services.
 Original MarkeTOB code is licensed under [Apache License 2.0](LICENSE).

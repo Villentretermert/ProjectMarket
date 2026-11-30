@@ -1,0 +1,570 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-30",
+  "proxy_image_id": "sha256:031c3f1f15156d1a0054dbe3328220c81ca0090b9dab5384fd0210d88672164b",
+  "bindings": {
+    "third_party/alpine-68958f1/sources.json": "66a77b5b5e33aa5acc5d0d88db14e6bce451c9ad3db28c94fd001a4d4aae7d82",
+    "third_party/schema-20261109/inventory.json": "f11860d84d37417ca2ec75f9a398632eb67c6033490a8b3c46dd4f00ccb81340",
+    "third_party/delivery-schema-20261109/recipe.json": "782c0bb93d4560302685264cfda136fa52c806f579d2ec400c266b0c780fa2a3",
+    "third_party/debian-68958f1/manifest.json": "506488bdca23c5493f518fcc69dfd95d92e33762846359d3b4bb8ba8956b7bdd",
+    "third_party/68958f1/inventory.json": "246af97f6dc54724b96efe4d422b811d20da164ce48e4c380dd191238be0b041"
+  },
+  "packages": [
+    {
+      "name": "alpine-baselayout",
+      "version": "3.7.2-r0",
+      "source_package": "alpine-baselayout",
+      "source_commit": "15b3b78187b3808104f98f765e9632e0b09281a7",
+      "declared_license": "GPL-2.0-only",
+      "decision": "unresolved",
+      "package_attribution_complete": false,
+      "open_items": [
+        "package-attribution"
+      ],
+      "notices": []
+    },
+    {
+      "name": "alpine-baselayout-data",
+      "version": "3.7.2-r0",
+      "source_package": "alpine-baselayout",
+      "source_commit": "15b3b78187b3808104f98f765e9632e0b09281a7",
+      "declared_license": "GPL-2.0-only",
+      "decision": "partial-subcomponent-notice",
+      "package_attribution_complete": false,
+      "open_items": [
+        "package-attribution"
+      ],
+      "notices": [
+        {
+          "path": "notices/netbase-copyright.txt",
+          "terms": "notices/GPL-2.txt",
+          "installed_paths": [
+            "etc/protocols",
+            "etc/services"
+          ],
+          "scope": "Only the two exact netbase 6.4 files; no inference for other package files."
+        }
+      ]
+    },
+    {
+      "name": "alpine-keys",
+      "version": "2.6-r0",
+      "source_package": "alpine-keys",
+      "source_commit": "b9f23becced4d7b3ccc0fa0f28530243ccd314a0",
+      "declared_license": "MIT",
+      "decision": "unresolved",
+      "package_attribution_complete": false,
+      "open_items": [
+        "package-attribution"
+      ],
+      "notices": []
+    },
+    {
+      "name": "alpine-release",
+      "version": "3.23.7-r0",
+      "source_package": "alpine-base",
+      "source_commit": "13bdc4d2587d70f0c94daf578deaafe046796112",
+      "declared_license": "MIT",
+      "decision": "unresolved",
+      "package_attribution_complete": false,
+      "open_items": [
+        "package-attribution"
+      ],
+      "notices": []
+    }
+  ],
+  "trees": {
+    "alpine-baselayout": {
+      "root": "trees/alpine-baselayout/root.json",
+      "main": "trees/alpine-baselayout/main.json",
+      "package": "trees/alpine-baselayout/package.json"
+    },
+    "alpine-keys": {
+      "root": "trees/alpine-keys/root.json",
+      "main": "trees/alpine-keys/main.json",
+      "package": "trees/alpine-keys/package.json"
+    },
+    "alpine-base": {
+      "root": "trees/alpine-base/root.json",
+      "main": "trees/alpine-base/main.json",
+      "package": "trees/alpine-base/package.json"
+    }
+  },
+  "files": {
+    "ancestors/alpine-base/main/.rootbld-repositories": {
+      "size": 22,
+      "sha256": "f360ef0024081d77752c1f9a0494b12deae31ccb8c3545ebd93b310b71392e01",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/13bdc4d2587d70f0c94daf578deaafe046796112/main/.rootbld-repositories",
+      "git_blob": "2c1c2b471c73c24d3530de6fa390bc50b2fa7e77"
+    },
+    "ancestors/alpine-base/root/.editorconfig": {
+      "size": 371,
+      "sha256": "0b4143cfad77f7ac8b6ba366850bcdfb656fff1246136d7af32ae5f0e4b1b1c4",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/13bdc4d2587d70f0c94daf578deaafe046796112/.editorconfig",
+      "git_blob": "85d4df20ce3cce7d9bf31f98ee2239683fdc776e"
+    },
+    "ancestors/alpine-base/root/.gitattributes": {
+      "size": 60,
+      "sha256": "e6606e2e149f14098959a7b947072db4fa1c713b582556b3beaba7425a6970d3",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/13bdc4d2587d70f0c94daf578deaafe046796112/.gitattributes",
+      "git_blob": "0493cf8daa1629bdba77e9bdde6106ff9783fc50"
+    },
+    "ancestors/alpine-base/root/.gitignore": {
+      "size": 110,
+      "sha256": "08de542a60d223640718772e23218861710997fe7c3e0e8dcd89eb6750cd248e",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/13bdc4d2587d70f0c94daf578deaafe046796112/.gitignore",
+      "git_blob": "43fb11d16d0008c3314eeab288f49b6189d680dd"
+    },
+    "ancestors/alpine-base/root/.gitlab-ci.yml": {
+      "size": 3094,
+      "sha256": "fad106323e2dc5b6cbe8e180fc9acd76f45e9577b7e8304046c50b0b0008ec4d",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/13bdc4d2587d70f0c94daf578deaafe046796112/.gitlab-ci.yml",
+      "git_blob": "69de29c9cfd2e94cf306923bdea695e555ac7ca8"
+    },
+    "ancestors/alpine-base/root/.mailmap": {
+      "size": 1364,
+      "sha256": "0bf4820728d759ebbbbc5b6e0a1406f568aeb3c12662025cebac258225a53b61",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/13bdc4d2587d70f0c94daf578deaafe046796112/.mailmap",
+      "git_blob": "b7bf3d42eb30206489f669629bd95c8fcb2d2ee6"
+    },
+    "ancestors/alpine-base/root/CODINGSTYLE.md": {
+      "size": 7341,
+      "sha256": "14b84b3966c4d5ce838182103cdd2f9689c1a921c54208dc983718f5c25a685e",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/13bdc4d2587d70f0c94daf578deaafe046796112/CODINGSTYLE.md",
+      "git_blob": "8d11373a95ba9d87c8a51193c37d5aa02e2dd301"
+    },
+    "ancestors/alpine-base/root/COMMITSTYLE.md": {
+      "size": 6518,
+      "sha256": "503625bc91c9db2b226d6a22004e975bcdbce98304990760b2aea2dc95c3f2c8",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/13bdc4d2587d70f0c94daf578deaafe046796112/COMMITSTYLE.md",
+      "git_blob": "ab8c36d86bcf6eaaff348f1c24bf6594bdcabdfb"
+    },
+    "ancestors/alpine-base/root/README.md": {
+      "size": 3514,
+      "sha256": "ae4b731c5ec54ab44908c161fe2a54b7cd51b0273a447e7d961dbb7157818d5a",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/13bdc4d2587d70f0c94daf578deaafe046796112/README.md",
+      "git_blob": "27d11c0186c4e846c5d5f64af7121cadbb8d785f"
+    },
+    "ancestors/alpine-baselayout/main/.rootbld-repositories": {
+      "size": 22,
+      "sha256": "f360ef0024081d77752c1f9a0494b12deae31ccb8c3545ebd93b310b71392e01",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/15b3b78187b3808104f98f765e9632e0b09281a7/main/.rootbld-repositories",
+      "git_blob": "2c1c2b471c73c24d3530de6fa390bc50b2fa7e77"
+    },
+    "ancestors/alpine-baselayout/root/.editorconfig": {
+      "size": 371,
+      "sha256": "0b4143cfad77f7ac8b6ba366850bcdfb656fff1246136d7af32ae5f0e4b1b1c4",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/15b3b78187b3808104f98f765e9632e0b09281a7/.editorconfig",
+      "git_blob": "85d4df20ce3cce7d9bf31f98ee2239683fdc776e"
+    },
+    "ancestors/alpine-baselayout/root/.gitattributes": {
+      "size": 60,
+      "sha256": "e6606e2e149f14098959a7b947072db4fa1c713b582556b3beaba7425a6970d3",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/15b3b78187b3808104f98f765e9632e0b09281a7/.gitattributes",
+      "git_blob": "0493cf8daa1629bdba77e9bdde6106ff9783fc50"
+    },
+    "ancestors/alpine-baselayout/root/.gitignore": {
+      "size": 110,
+      "sha256": "08de542a60d223640718772e23218861710997fe7c3e0e8dcd89eb6750cd248e",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/15b3b78187b3808104f98f765e9632e0b09281a7/.gitignore",
+      "git_blob": "43fb11d16d0008c3314eeab288f49b6189d680dd"
+    },
+    "ancestors/alpine-baselayout/root/.gitlab-ci.yml": {
+      "size": 3094,
+      "sha256": "fad106323e2dc5b6cbe8e180fc9acd76f45e9577b7e8304046c50b0b0008ec4d",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/15b3b78187b3808104f98f765e9632e0b09281a7/.gitlab-ci.yml",
+      "git_blob": "69de29c9cfd2e94cf306923bdea695e555ac7ca8"
+    },
+    "ancestors/alpine-baselayout/root/.mailmap": {
+      "size": 1364,
+      "sha256": "0bf4820728d759ebbbbc5b6e0a1406f568aeb3c12662025cebac258225a53b61",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/15b3b78187b3808104f98f765e9632e0b09281a7/.mailmap",
+      "git_blob": "b7bf3d42eb30206489f669629bd95c8fcb2d2ee6"
+    },
+    "ancestors/alpine-baselayout/root/CODINGSTYLE.md": {
+      "size": 7341,
+      "sha256": "14b84b3966c4d5ce838182103cdd2f9689c1a921c54208dc983718f5c25a685e",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/15b3b78187b3808104f98f765e9632e0b09281a7/CODINGSTYLE.md",
+      "git_blob": "8d11373a95ba9d87c8a51193c37d5aa02e2dd301"
+    },
+    "ancestors/alpine-baselayout/root/COMMITSTYLE.md": {
+      "size": 6518,
+      "sha256": "503625bc91c9db2b226d6a22004e975bcdbce98304990760b2aea2dc95c3f2c8",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/15b3b78187b3808104f98f765e9632e0b09281a7/COMMITSTYLE.md",
+      "git_blob": "ab8c36d86bcf6eaaff348f1c24bf6594bdcabdfb"
+    },
+    "ancestors/alpine-baselayout/root/README.md": {
+      "size": 3514,
+      "sha256": "ae4b731c5ec54ab44908c161fe2a54b7cd51b0273a447e7d961dbb7157818d5a",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/15b3b78187b3808104f98f765e9632e0b09281a7/README.md",
+      "git_blob": "27d11c0186c4e846c5d5f64af7121cadbb8d785f"
+    },
+    "ancestors/alpine-keys/main/.rootbld-repositories": {
+      "size": 22,
+      "sha256": "f360ef0024081d77752c1f9a0494b12deae31ccb8c3545ebd93b310b71392e01",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/b9f23becced4d7b3ccc0fa0f28530243ccd314a0/main/.rootbld-repositories",
+      "git_blob": "2c1c2b471c73c24d3530de6fa390bc50b2fa7e77"
+    },
+    "ancestors/alpine-keys/root/.editorconfig": {
+      "size": 371,
+      "sha256": "0b4143cfad77f7ac8b6ba366850bcdfb656fff1246136d7af32ae5f0e4b1b1c4",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/b9f23becced4d7b3ccc0fa0f28530243ccd314a0/.editorconfig",
+      "git_blob": "85d4df20ce3cce7d9bf31f98ee2239683fdc776e"
+    },
+    "ancestors/alpine-keys/root/.gitattributes": {
+      "size": 60,
+      "sha256": "e6606e2e149f14098959a7b947072db4fa1c713b582556b3beaba7425a6970d3",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/b9f23becced4d7b3ccc0fa0f28530243ccd314a0/.gitattributes",
+      "git_blob": "0493cf8daa1629bdba77e9bdde6106ff9783fc50"
+    },
+    "ancestors/alpine-keys/root/.gitignore": {
+      "size": 110,
+      "sha256": "08de542a60d223640718772e23218861710997fe7c3e0e8dcd89eb6750cd248e",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/b9f23becced4d7b3ccc0fa0f28530243ccd314a0/.gitignore",
+      "git_blob": "43fb11d16d0008c3314eeab288f49b6189d680dd"
+    },
+    "ancestors/alpine-keys/root/.gitlab-ci.yml": {
+      "size": 3243,
+      "sha256": "a040e38d341ff436551fefd0dced5571d3bd7a087f7ed3b523dfde309306fe90",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/b9f23becced4d7b3ccc0fa0f28530243ccd314a0/.gitlab-ci.yml",
+      "git_blob": "8e3e7c12d58eca9be1d19625c93b27fdf9e94e55"
+    },
+    "ancestors/alpine-keys/root/.mailmap": {
+      "size": 1364,
+      "sha256": "0bf4820728d759ebbbbc5b6e0a1406f568aeb3c12662025cebac258225a53b61",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/b9f23becced4d7b3ccc0fa0f28530243ccd314a0/.mailmap",
+      "git_blob": "b7bf3d42eb30206489f669629bd95c8fcb2d2ee6"
+    },
+    "ancestors/alpine-keys/root/CODINGSTYLE.md": {
+      "size": 7341,
+      "sha256": "7b0b4869ef91cb3d8aefcf5dc922ab9fb49c3013745b97cfb963336f4f9ee188",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/b9f23becced4d7b3ccc0fa0f28530243ccd314a0/CODINGSTYLE.md",
+      "git_blob": "69a35f242ebaca285526259a266eb5b77a613718"
+    },
+    "ancestors/alpine-keys/root/COMMITSTYLE.md": {
+      "size": 6518,
+      "sha256": "503625bc91c9db2b226d6a22004e975bcdbce98304990760b2aea2dc95c3f2c8",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/b9f23becced4d7b3ccc0fa0f28530243ccd314a0/COMMITSTYLE.md",
+      "git_blob": "ab8c36d86bcf6eaaff348f1c24bf6594bdcabdfb"
+    },
+    "ancestors/alpine-keys/root/README.md": {
+      "size": 3514,
+      "sha256": "ae4b731c5ec54ab44908c161fe2a54b7cd51b0273a447e7d961dbb7157818d5a",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/b9f23becced4d7b3ccc0fa0f28530243ccd314a0/README.md",
+      "git_blob": "27d11c0186c4e846c5d5f64af7121cadbb8d785f"
+    },
+    "aports/alpine-base/APKBUILD": {
+      "size": 1507,
+      "sha256": "99c53312653bd0701db3ade7418b765803b85828495b65d8031fe0a4962ec14e",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/13bdc4d2587d70f0c94daf578deaafe046796112/main/alpine-base/APKBUILD",
+      "git_blob": "04323c44d56eb5b94aa512f7fb01ac5572ddd038"
+    },
+    "aports/alpine-baselayout/20locale.sh": {
+      "size": 97,
+      "sha256": "284a6ef56ab97a13a777c6b01ae14f2cc3d2b7a29c19e750e622e70cc3c73186",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/15b3b78187b3808104f98f765e9632e0b09281a7/main/alpine-baselayout/20locale.sh",
+      "git_blob": "9b9fde51f510e8d4ddb79f3ea0423ec75efb9297"
+    },
+    "aports/alpine-baselayout/APKBUILD": {
+      "size": 8670,
+      "sha256": "3e87be1806f9513edfd22a555bf16cba43c5e66b9b1b91319925bea4d5c385c3",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/15b3b78187b3808104f98f765e9632e0b09281a7/main/alpine-baselayout/APKBUILD",
+      "git_blob": "fa8f0085c8cbfd18f6f0c119ce86b09c61191314"
+    },
+    "aports/alpine-baselayout/aliases.conf": {
+      "size": 1545,
+      "sha256": "3ebaba946f213670170c7d69949f690a3854553bd0b1560f1d980cba4c83a942",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/15b3b78187b3808104f98f765e9632e0b09281a7/main/alpine-baselayout/aliases.conf",
+      "git_blob": "b1790179608c46f117fd36073e2316546ca08acd"
+    },
+    "aports/alpine-baselayout/alpine-baselayout.post-install": {
+      "size": 453,
+      "sha256": "dd30b63bfbe4f7d8085f57840e15b84015b3518d6f282a3e0924f73a61000016",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/15b3b78187b3808104f98f765e9632e0b09281a7/main/alpine-baselayout/alpine-baselayout.post-install",
+      "git_blob": "88966d35c3327efc03e5d383fa577782ea256c5d"
+    },
+    "aports/alpine-baselayout/alpine-baselayout.post-upgrade": {
+      "size": 30,
+      "sha256": "53f570f015ac2086597ab62accc6ad08600e2994577ac622263f17e9de39d2e2",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/15b3b78187b3808104f98f765e9632e0b09281a7/main/alpine-baselayout/alpine-baselayout.post-upgrade",
+      "git_blob": "0e73fc07f3bfd966d5ed2e4be2a4838422dab0ed"
+    },
+    "aports/alpine-baselayout/alpine-baselayout.pre-install": {
+      "size": 56,
+      "sha256": "28ecff91a36f438ca26bc8cc08d857863378aa94eab399a1f413e52501b86f85",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/15b3b78187b3808104f98f765e9632e0b09281a7/main/alpine-baselayout/alpine-baselayout.pre-install",
+      "git_blob": "fc0d0b9f5dab5ce07189ead013e0fb8a6fbc0bc8"
+    },
+    "aports/alpine-baselayout/alpine-baselayout.pre-upgrade": {
+      "size": 944,
+      "sha256": "3f35fa5402d397389f366e8934ba0f800a017a149f4281dc8c22762419e47e10",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/15b3b78187b3808104f98f765e9632e0b09281a7/main/alpine-baselayout/alpine-baselayout.pre-upgrade",
+      "git_blob": "b89ad05a74debf8a6f6001b05526770feb40ee88"
+    },
+    "aports/alpine-baselayout/blacklist.conf": {
+      "size": 2247,
+      "sha256": "0e9ab848289bfb20b9b066d05c8b1383a7c92b97ff8072a50806054b5d3fd739",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/15b3b78187b3808104f98f765e9632e0b09281a7/main/alpine-baselayout/blacklist.conf",
+      "git_blob": "f14a1233af1c6160f3ed507283b09853ee8ad5ca"
+    },
+    "aports/alpine-baselayout/color_prompt.sh.disabled": {
+      "size": 447,
+      "sha256": "ba24425c6864a5d17fa0fdaf914c4d21419e47c4d62080c33830af059fe46617",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/15b3b78187b3808104f98f765e9632e0b09281a7/main/alpine-baselayout/color_prompt.sh.disabled",
+      "git_blob": "96e47891b31f72ed8f4073061ff48288a4d3cb7b"
+    },
+    "aports/alpine-baselayout/crontab": {
+      "size": 283,
+      "sha256": "575d810a9fae5f2f0671c9b2c0ce973e46c7207fbe5cb8d1b0d1836a6a0470e3",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/15b3b78187b3808104f98f765e9632e0b09281a7/main/alpine-baselayout/crontab",
+      "git_blob": "fd8acd8b9a27203f33bd213e9a38d975cbef8dcc"
+    },
+    "aports/alpine-baselayout/group": {
+      "size": 510,
+      "sha256": "6fb6ab5a5526e6f4896b70c7e3c350fd475158a1f0d7b5fc0f3f9bd57f1c3be8",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/15b3b78187b3808104f98f765e9632e0b09281a7/main/alpine-baselayout/group",
+      "git_blob": "4a0d291366667f110e5f4d890c585f929fba517e"
+    },
+    "aports/alpine-baselayout/hier.7": {
+      "size": 6734,
+      "sha256": "161752158d4dcb84570b33b1c4041c11d754a4bf799a3ade2ce56b811b6b7578",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/15b3b78187b3808104f98f765e9632e0b09281a7/main/alpine-baselayout/hier.7",
+      "git_blob": "66ea51b42d3918658f98672d084de90c4834bd30"
+    },
+    "aports/alpine-baselayout/i386.conf": {
+      "size": 122,
+      "sha256": "6c46c4cbfb8b7594f19eb94801a350fa2221ae9ac5239a8819d15555caa76ae8",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/15b3b78187b3808104f98f765e9632e0b09281a7/main/alpine-baselayout/i386.conf",
+      "git_blob": "b89459f1ef675fced8b3fcf97cca1a4ed0e55f01"
+    },
+    "aports/alpine-baselayout/inittab": {
+      "size": 570,
+      "sha256": "7326d8ad56bf5fea63b1ca516a747ff6e6723e25ae84a93c31620b03de6c001d",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/15b3b78187b3808104f98f765e9632e0b09281a7/main/alpine-baselayout/inittab",
+      "git_blob": "5294b8f53b1c9946e66bf75b37644af6cd94cfb1"
+    },
+    "aports/alpine-baselayout/passwd": {
+      "size": 702,
+      "sha256": "31a94f06f17bc3b9085fccab1d0fa6ee9e79c4a1e4d91f617fa5de95863be015",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/15b3b78187b3808104f98f765e9632e0b09281a7/main/alpine-baselayout/passwd",
+      "git_blob": "1130fa0b21cc1bf66f41206ffad4748ffe457af1"
+    },
+    "aports/alpine-baselayout/profile": {
+      "size": 547,
+      "sha256": "87e8643d3ce156de0c09370d4d39446f30bd00d264bea248abc191c4d7b9df3e",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/15b3b78187b3808104f98f765e9632e0b09281a7/main/alpine-baselayout/profile",
+      "git_blob": "fbc3ba0cd506424c1b67b1a2397aa1097803ad25"
+    },
+    "aports/alpine-baselayout/usr_merge_nag.sh": {
+      "size": 699,
+      "sha256": "3add5845c64bec8ef8dfe27087401a83816ea7cdda20e77826d2ba5516c7434c",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/15b3b78187b3808104f98f765e9632e0b09281a7/main/alpine-baselayout/usr_merge_nag.sh",
+      "git_blob": "fc2b5ceb054986a3bbb50350e96c3c4b833fdbbd"
+    },
+    "aports/alpine-keys/APKBUILD": {
+      "size": 5259,
+      "sha256": "cb352e13b9e481b424763bd36d3afdb81ac308e508abed15eb7175530050bd3f",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/b9f23becced4d7b3ccc0fa0f28530243ccd314a0/main/alpine-keys/APKBUILD",
+      "git_blob": "ce73c58e12d1687ca50e27c962c159aaf99e6180"
+    },
+    "aports/alpine-keys/alpine-devel@lists.alpinelinux.org-4a6a0840.rsa.pub": {
+      "size": 451,
+      "sha256": "9c102bcc376af1498d549b77bdbfa815ae86faa1d2d82f040e616b18ef2df2d4",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/b9f23becced4d7b3ccc0fa0f28530243ccd314a0/main/alpine-keys/alpine-devel%40lists.alpinelinux.org-4a6a0840.rsa.pub",
+      "git_blob": "bb4bdc80fd10d0609f67076f05e17aafdff75415"
+    },
+    "aports/alpine-keys/alpine-devel@lists.alpinelinux.org-5243ef4b.rsa.pub": {
+      "size": 451,
+      "sha256": "ebf31683b56410ecc4c00acd9f6e2839e237a3b62b5ae7ef686705c7ba0396a9",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/b9f23becced4d7b3ccc0fa0f28530243ccd314a0/main/alpine-keys/alpine-devel%40lists.alpinelinux.org-5243ef4b.rsa.pub",
+      "git_blob": "6cbfad7441d0193d6f2f64dfb47797975bcc54b1"
+    },
+    "aports/alpine-keys/alpine-devel@lists.alpinelinux.org-524d27bb.rsa.pub": {
+      "size": 451,
+      "sha256": "1bb2a846c0ea4ca9d0e7862f970863857fc33c32f5506098c636a62a726a847b",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/b9f23becced4d7b3ccc0fa0f28530243ccd314a0/main/alpine-keys/alpine-devel%40lists.alpinelinux.org-524d27bb.rsa.pub",
+      "git_blob": "1d34c93e37843fc494ae8d685d08665e844fecba"
+    },
+    "aports/alpine-keys/alpine-devel@lists.alpinelinux.org-5261cecb.rsa.pub": {
+      "size": 451,
+      "sha256": "12f899e55a7691225603d6fb3324940fc51cd7f133e7ead788663c2b7eecb00c",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/b9f23becced4d7b3ccc0fa0f28530243ccd314a0/main/alpine-keys/alpine-devel%40lists.alpinelinux.org-5261cecb.rsa.pub",
+      "git_blob": "83f0658e9ca16c4bad20a219318497313a45b7bb"
+    },
+    "aports/alpine-keys/alpine-devel@lists.alpinelinux.org-58199dcc.rsa.pub": {
+      "size": 451,
+      "sha256": "73867d92083f2f8ab899a26ccda7ef63dfaa0032a938620eda605558958a8041",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/b9f23becced4d7b3ccc0fa0f28530243ccd314a0/main/alpine-keys/alpine-devel%40lists.alpinelinux.org-58199dcc.rsa.pub",
+      "git_blob": "2b99a0d195116f2c7ba081747da873f9b74b07d4"
+    },
+    "aports/alpine-keys/alpine-devel@lists.alpinelinux.org-58cbb476.rsa.pub": {
+      "size": 451,
+      "sha256": "9a4cd858d9710963848e6d5f555325dc199d1c952b01cf6e64da2c15deedbd97",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/b9f23becced4d7b3ccc0fa0f28530243ccd314a0/main/alpine-keys/alpine-devel%40lists.alpinelinux.org-58cbb476.rsa.pub",
+      "git_blob": "a9ead55ed05182378d50e40ff94f15eac1b40419"
+    },
+    "aports/alpine-keys/alpine-devel@lists.alpinelinux.org-58e4f17d.rsa.pub": {
+      "size": 451,
+      "sha256": "780b3ed41786772cbc7b68136546fa3f897f28a23b30c72dde6225319c44cfff",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/b9f23becced4d7b3ccc0fa0f28530243ccd314a0/main/alpine-keys/alpine-devel%40lists.alpinelinux.org-58e4f17d.rsa.pub",
+      "git_blob": "8f990949b9e70dd3be886664e5c4a41dc67c1ecb"
+    },
+    "aports/alpine-keys/alpine-devel@lists.alpinelinux.org-5e69ca50.rsa.pub": {
+      "size": 451,
+      "sha256": "59c01c57b446633249f67c04b115dd6787f4378f183dff2bbf65406df93f176d",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/b9f23becced4d7b3ccc0fa0f28530243ccd314a0/main/alpine-keys/alpine-devel%40lists.alpinelinux.org-5e69ca50.rsa.pub",
+      "git_blob": "097740ebd32935ed9b6b2f9e7bd227320fb4dabd"
+    },
+    "aports/alpine-keys/alpine-devel@lists.alpinelinux.org-60ac2099.rsa.pub": {
+      "size": 451,
+      "sha256": "db0b49163f07ffba64a5ca198bcf1688610b0bd1f0d8d5afeaf78559d73f2278",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/b9f23becced4d7b3ccc0fa0f28530243ccd314a0/main/alpine-keys/alpine-devel%40lists.alpinelinux.org-60ac2099.rsa.pub",
+      "git_blob": "2b8a4a93e060a3c03a2e482a0dc959aa06542282"
+    },
+    "aports/alpine-keys/alpine-devel@lists.alpinelinux.org-6165ee59.rsa.pub": {
+      "size": 800,
+      "sha256": "207e4696d3c05f7cb05966aee557307151f1f00217af4143c1bcaf33b8df733f",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/b9f23becced4d7b3ccc0fa0f28530243ccd314a0/main/alpine-keys/alpine-devel%40lists.alpinelinux.org-6165ee59.rsa.pub",
+      "git_blob": "f2165aebadab1c1e43798f1278c3897d85f16da1"
+    },
+    "aports/alpine-keys/alpine-devel@lists.alpinelinux.org-61666e3f.rsa.pub": {
+      "size": 800,
+      "sha256": "128d34d4aec39b0daedea8163cd8dc24dff36fd3d848630ab97eeb1d3084bbb3",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/b9f23becced4d7b3ccc0fa0f28530243ccd314a0/main/alpine-keys/alpine-devel%40lists.alpinelinux.org-61666e3f.rsa.pub",
+      "git_blob": "aa63d81d6625e3b16d87db1946b69466f3bd2095"
+    },
+    "aports/alpine-keys/alpine-devel@lists.alpinelinux.org-616a9724.rsa.pub": {
+      "size": 800,
+      "sha256": "10877cce0a935e46ad88cb79e174a2491680508eccda08e92bf04fb9bf37fbc1",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/b9f23becced4d7b3ccc0fa0f28530243ccd314a0/main/alpine-keys/alpine-devel%40lists.alpinelinux.org-616a9724.rsa.pub",
+      "git_blob": "59c330e9f73cc10ae21bf94062711637141cf81b"
+    },
+    "aports/alpine-keys/alpine-devel@lists.alpinelinux.org-616abc23.rsa.pub": {
+      "size": 800,
+      "sha256": "4a095a9daca86da496a3cd9adcd95ee2197fdbeb84638656d469f05a4d740751",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/b9f23becced4d7b3ccc0fa0f28530243ccd314a0/main/alpine-keys/alpine-devel%40lists.alpinelinux.org-616abc23.rsa.pub",
+      "git_blob": "915bc566b7429b7ee6ca06b0947163c49d496dda"
+    },
+    "aports/alpine-keys/alpine-devel@lists.alpinelinux.org-616ac3bc.rsa.pub": {
+      "size": 800,
+      "sha256": "0caf5662fde45616d88cfd7021b7bda269a2fcaf311e51c48945a967a609ec0b",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/b9f23becced4d7b3ccc0fa0f28530243ccd314a0/main/alpine-keys/alpine-devel%40lists.alpinelinux.org-616ac3bc.rsa.pub",
+      "git_blob": "1e49d246902b76996e4eefb52c7ae61cc09f45f9"
+    },
+    "aports/alpine-keys/alpine-devel@lists.alpinelinux.org-616adfeb.rsa.pub": {
+      "size": 800,
+      "sha256": "ebe717d228555aa58133c202314a451f81e71f174781fd7ff8d8970d6cfa60da",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/b9f23becced4d7b3ccc0fa0f28530243ccd314a0/main/alpine-keys/alpine-devel%40lists.alpinelinux.org-616adfeb.rsa.pub",
+      "git_blob": "bb15efe96d7c95a0602b243ce0848aa42cf80020"
+    },
+    "aports/alpine-keys/alpine-devel@lists.alpinelinux.org-616ae350.rsa.pub": {
+      "size": 800,
+      "sha256": "d11f6b21c61b4274e182eb888883a8ba8acdbf820dcc7a6d82a7d9fc2fd2836d",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/b9f23becced4d7b3ccc0fa0f28530243ccd314a0/main/alpine-keys/alpine-devel%40lists.alpinelinux.org-616ae350.rsa.pub",
+      "git_blob": "0ecbccc2e4aea1d7394ace8f9a896b061a821453"
+    },
+    "aports/alpine-keys/alpine-devel@lists.alpinelinux.org-616db30d.rsa.pub": {
+      "size": 800,
+      "sha256": "40a216cbd163f22e5f16a9e0929de7cde221b9cbae8e36aa368b1e128afe0a31",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/b9f23becced4d7b3ccc0fa0f28530243ccd314a0/main/alpine-keys/alpine-devel%40lists.alpinelinux.org-616db30d.rsa.pub",
+      "git_blob": "ceffa3ace9c4454c8cde399732ecee535a13efac"
+    },
+    "aports/alpine-keys/alpine-devel@lists.alpinelinux.org-66ba20fe.rsa.pub": {
+      "size": 800,
+      "sha256": "7cf4cb8314e6ccc985b0d7f1aa0c6e0a81e3588f69a41f383af7a63d1ba61793",
+      "url": "https://raw.githubusercontent.com/alpinelinux/aports/b9f23becced4d7b3ccc0fa0f28530243ccd314a0/main/alpine-keys/alpine-devel%40lists.alpinelinux.org-66ba20fe.rsa.pub",
+      "git_blob": "e8bb47600fed4bdace8a3c366cd3762aec119933"
+    },
+    "netbase/netbase_6.4.tar.xz": {
+      "size": 32712,
+      "sha256": "fa6621826ff1150e581bd90bc3c8a4ecafe5df90404f207db6dcdf2c75f26ad7",
+      "url": "https://deb.debian.org/debian/pool/main/n/netbase/netbase_6.4.tar.xz"
+    },
+    "notices/GPL-2.txt": {
+      "size": 18092,
+      "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+    },
+    "notices/netbase-copyright.txt": {
+      "size": 1234,
+      "sha256": "795b66147ea5ad692991caa7008ece551fb0fa88b9c53656223bd1518dc58ab2"
+    },
+    "runtime/etc/alpine-release": {
+      "size": 7,
+      "sha256": "675b352680768c7e08c2412923303c0579852188c444d1bfc3c593b5fcaf1017"
+    },
+    "runtime/etc/protocols": {
+      "size": 3144,
+      "sha256": "4959498abbadaa1e50894a266f8d0d94500101cfe5b5f09dcad82e9d5bdfab46"
+    },
+    "runtime/etc/services": {
+      "size": 12813,
+      "sha256": "f6183055fd949f9c53d49ee620f85d0150123ea691d25ed1bba0c641b4ee2f48"
+    },
+    "runtime/lib/apk/db/installed": {
+      "size": 31827,
+      "sha256": "93a2cfa7ccb6eda92f9eb8a7d42443941edabb1caa87e948293d26549b1bb1f8"
+    },
+    "runtime/usr/lib/os-release": {
+      "size": 188,
+      "sha256": "972031e31504f4b538ef7b637fe19b8ffb3fad9d1eaa6964d3402dd7c199d753"
+    },
+    "sources/alpine-baselayout/protocols-6.4": {
+      "size": 3144,
+      "sha256": "4959498abbadaa1e50894a266f8d0d94500101cfe5b5f09dcad82e9d5bdfab46",
+      "url": "https://distfiles.alpinelinux.org/distfiles/v3.23/protocols-6.4"
+    },
+    "sources/alpine-baselayout/services-6.4": {
+      "size": 12813,
+      "sha256": "f6183055fd949f9c53d49ee620f85d0150123ea691d25ed1bba0c641b4ee2f48",
+      "url": "https://distfiles.alpinelinux.org/distfiles/v3.23/services-6.4"
+    },
+    "trees/alpine-base/main.json": {
+      "size": 346117,
+      "sha256": "b180ae065557735396448acba4d3c69076063280a1f84497e4e8c8cd5dba14b1",
+      "url": "https://api.github.com/repos/alpinelinux/aports/git/trees/f17018ac262d6762c51ad719ccedb3b1587330e8"
+    },
+    "trees/alpine-base/package.json": {
+      "size": 402,
+      "sha256": "d25b3f33cba7f0c5c98a33d999fb12930ee5b5517b18546a64b5e20254a84385",
+      "url": "https://api.github.com/repos/alpinelinux/aports/git/trees/62388b36aec2735eaf74c2ce92bd49076ccd530b"
+    },
+    "trees/alpine-base/root.json": {
+      "size": 3392,
+      "sha256": "ba0997588bbfdcc11961d346339820f7bb6c1d8e1c45c229dd5e6af54ed7d449",
+      "url": "https://api.github.com/repos/alpinelinux/aports/git/trees/13bdc4d2587d70f0c94daf578deaafe046796112"
+    },
+    "trees/alpine-baselayout/main.json": {
+      "size": 346117,
+      "sha256": "503eaf93b6d5ea2a0ed10e767072ba796556cc2991e416d97f822759aae46202",
+      "url": "https://api.github.com/repos/alpinelinux/aports/git/trees/c7c1b2707c722f612ca57b999f736d688e8da4dd"
+    },
+    "trees/alpine-baselayout/package.json": {
+      "size": 3988,
+      "sha256": "00e27b1e21b183986d0c511709f385134e96861356bf95e994e79cc2538c34a8",
+      "url": "https://api.github.com/repos/alpinelinux/aports/git/trees/66d0248ae48341daf9aadef40ccac407e12d67a1"
+    },
+    "trees/alpine-baselayout/root.json": {
+      "size": 3392,
+      "sha256": "d79ff402fb12d040d48451cbff1924d141029c37c17c2df8c8327e27d7957750",
+      "url": "https://api.github.com/repos/alpinelinux/aports/git/trees/15b3b78187b3808104f98f765e9632e0b09281a7"
+    },
+    "trees/alpine-keys/main.json": {
+      "size": 345295,
+      "sha256": "6b4c23c520fe530e709849cdb05f83b2de784aca643847e260a1b76a0aa84921",
+      "url": "https://api.github.com/repos/alpinelinux/aports/git/trees/f1c08eba81ca1c2c6b1e72a170c9387841b1f792"
+    },
+    "trees/alpine-keys/package.json": {
+      "size": 5082,
+      "sha256": "04d9db505c81a0efbdb456c15be5d35ccd8f6a9d6ac75fba6eac0ff49000f85c",
+      "url": "https://api.github.com/repos/alpinelinux/aports/git/trees/ce77b3572b098dcdd3ce7a81e24aa4454f5448a5"
+    },
+    "trees/alpine-keys/root.json": {
+      "size": 3392,
+      "sha256": "5df299133a83866f66d2b6d26ddda85effc238d4f94a9a50b5efe1a984c94ff0",
+      "url": "https://api.github.com/repos/alpinelinux/aports/git/trees/b9f23becced4d7b3ccc0fa0f28530243ccd314a0"
+    }
+  },
+  "full_package_attribution_complete": false,
+  "review_scope": "All pinned package inputs and root/main regular files at each of three aports revisions. No conclusion about all repository history or all Alpine packages.",
+  "archive_sha256": "2a9f69da4288825129ec3b7d20866ee806bc9a6af500c6932c4513bcb9e3019c"
+}

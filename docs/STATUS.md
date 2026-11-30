@@ -1,5 +1,12 @@
 # Текущее состояние
 
+30 ноября: [PM-023-ALPATTR](task-results/PM-023-alpine-attribution-20261130.md) —
+проверены четыре Alpine-пакета; найдено уведомление netbase для двух точных
+файлов. Все четыре package-level gaps сохраняются. Отдельное дополнение
+83 файла/300 КБ, 76 публичных входов повторены; 89 focused tests, Ruff/mypy133,
+Windows/Linux offline и immutable-image probe PASS. Итог CI ожидается.
+Рабочий runtime и прежние kits сохранены; полная PM-023 открыта, 19/24.
+
 29 ноября: [локальный сервер проверен](task-results/LOCAL-SERVER-20261129.md),
 [Web доступен](http://127.0.0.1:19000/app/). Четыре Docker-сервиса healthy,
 каталог и Meduza RSS возобновлены с прежними ключами/журналами. HTTP/HTTPS,

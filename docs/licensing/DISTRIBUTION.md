@@ -1,5 +1,10 @@
 # Лицензии и подготовка к распространению
 
+30 ноября: [четыре Alpine attribution gaps исследованы](ALPINE_ATTRIBUTION.md).
+Добавлено scoped netbase 6.4 copyright для двух точных файлов baselayout-data;
+83 файла доказательств и отдельная проверка. Полное авторство четырёх пакетов
+остаётся открытым; исторические inventories/kits не переписаны.
+
 24 ноября: [offline Go rebuild](GO_REBUILD.md) проверяет воспроизведение
 двух Go binaries из переданных inputs с готовым закреплённым компилятором.
 Bootstrap compiler и полный Docker/native rebuild остаются отдельными проверками.

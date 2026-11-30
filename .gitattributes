@@ -27,3 +27,5 @@ third_party/go-schema-20261109/* -text
 # go version -m emits a trailing tab; the recorded release metadata uses CRLF.
 third_party/go-schema-20261109/*-build-info.txt whitespace=-blank-at-eol
 third_party/go-schema-20261109/go-release.json whitespace=cr-at-eol
+
+third_party/alpine-attribution-schema-20261109/review.json text eol=lf
