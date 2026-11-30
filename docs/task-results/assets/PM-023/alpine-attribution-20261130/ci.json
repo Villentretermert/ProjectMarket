@@ -1,0 +1,47 @@
+{
+  "task": "PM-023-ALPATTR",
+  "date": "2026-11-30",
+  "commit": "2bd7cd7e5b51d3732ad0204c6cffd33042320a95",
+  "run_id": 46337805166,
+  "url": "https://github.com/Villentretermert/ProjectMarket/actions/runs/46337805166",
+  "result": "PASS",
+  "jobs": [
+    {
+      "id": 141582082180,
+      "name": "PostgreSQL / identity, bots, ingestion and channels",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 141582082500,
+      "name": "Python / windows-latest",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 141582082528,
+      "name": "Docker / PostgreSQL",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 141582082531,
+      "name": "Python / ubuntu-latest",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "counts": {
+    "linux_unit": 438,
+    "postgres_integration": 111,
+    "windows_unit": 436,
+    "windows_skipped_linux_only": 2,
+    "browser_checks": 69
+  },
+  "attribution": {
+    "evidence_files": 83,
+    "public_inputs_replayed": 76,
+    "archive_sha256": "2a9f69da4288825129ec3b7d20866ee806bc9a6af500c6932c4513bcb9e3019c",
+    "package_attribution_gaps_remaining": 4
+  }
+}

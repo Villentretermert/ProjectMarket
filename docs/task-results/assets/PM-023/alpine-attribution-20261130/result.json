@@ -19,5 +19,6 @@
   "mypy_files": 133,
   "runtime_changed": false,
   "historical_kits_changed": false,
-  "ci": "pending"
+  "ci": "PASS",
+  "ci_receipt": "ci.json"
 }

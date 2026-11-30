@@ -4,7 +4,9 @@
 проверены четыре Alpine-пакета; найдено уведомление netbase для двух точных
 файлов. Все четыре package-level gaps сохраняются. Отдельное дополнение
 83 файла/300 КБ, 76 публичных входов повторены; 89 focused tests, Ruff/mypy133,
-Windows/Linux offline и immutable-image probe PASS. Итог CI ожидается.
+Windows/Linux offline и immutable-image probe PASS. Все четыре задания
+CI 46337805166 на 2bd7cd7 PASS: 549 Python-тестов, 69 browser checks,
+Docker/HTTPS/backup/restore; Linux повторил 76 публичных входов.
 Рабочий runtime и прежние kits сохранены; полная PM-023 открыта, 19/24.
 
 29 ноября: [локальный сервер проверен](task-results/LOCAL-SERVER-20261129.md),

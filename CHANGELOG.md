@@ -4,7 +4,7 @@
 
 - Сохранены решения по четырём пакетам, точные aports revisions/inputs и ограниченный обзор родительских каталогов. Найдено netbase 6.4 copyright только для двух совпадающих source/runtime файлов; все четыре package-level gaps остаются открытыми.
 - Добавлены отдельный evidence archive (83 файла), Python verifier/replay/probe, инструкция, таблица решений и схема. Исторические inventories/kits и рабочий пилот сохранены.
-- 35 новых негативных/положительных тестов; 89 focused tests, Ruff/format/mypy133, offline Windows/Linux, повтор 76 публичных входов и immutable-image probe PASS. CI расширен проверкой дополнения; итог ожидается.
+- 35 новых негативных/положительных тестов; 89 focused tests, Ruff/format/mypy133, offline Windows/Linux, повтор 76 публичных входов и immutable-image probe PASS. Все четыре задания CI 46337805166 на 2bd7cd7 PASS: 549 Python-тестов, 69 browser checks, Docker/HTTPS/backup/restore; новые проверки прошли на обеих ОС, 76 входов повторены на Linux.
 - Полная PM-023, native/build/bootstrap и приёмочные условия открыты. Счётчик 19/24 и отсрочки сохраняются; сообщения сопровождающим не отправлялись.
 
 ## 2026-11-29 · LOCAL-SERVER — локальный сервер и боты

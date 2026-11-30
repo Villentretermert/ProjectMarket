@@ -2,7 +2,7 @@
 
 30 ноября 2026 · P1 · [план](../follow-ups/ALPINE-ATTRIBUTION-2026-11-24.md) ·
 [GitHub #28](https://github.com/Villentretermert/ProjectMarket/issues/28).
-Реализация и локальные проверки завершены; итог GitHub CI ожидается.
+Подзадача выполнена: локальные проверки и все четыре задания GitHub CI PASS.
 Полная PM-023 остаётся открытой, счётчик 19/24 не меняется.
 
 ## Результат
@@ -45,6 +45,13 @@ netbase 6.4 для двух файлов подпакета alpine-baselayout-da
   сеть отключена, рабочие volumes не подключались.
 - CI дополнен автономной проверкой на обеих ОС и сетевым повтором на Linux.
   Результаты локальной проверки: [квитанция](assets/PM-023/alpine-attribution-20261130/result.json).
+
+[CI 46337805166](https://github.com/Villentretermert/ProjectMarket/actions/runs/46337805166)
+на `2bd7cd7` прошёл полностью: Linux 438 unit + 111 integration = 549 Python
+tests; Windows 436 PASS/2 Linux-only skips; 69 browser checks. Docker/Web/API/bot,
+HTTPS/HTTP2, backup/isolated restore, прежняя offline Go пересборка PASS.
+Новые attribution steps прошли на обеих ОС; Linux повторил 76 входов с тем же
+archive SHA-256. [Квитанция CI](assets/PM-023/alpine-attribution-20261130/ci.json).
 
 ## Ограничения и дальнейшая работа
 
