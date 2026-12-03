@@ -1,0 +1,41 @@
+[
+  {
+    "name": "jsonschema-rs",
+    "rust": "1.98.1",
+    "returncode": 0,
+    "lines": 536,
+    "lock_unchanged": true,
+    "stderr_tail": "",
+    "unique_package_versions": 179,
+    "tree_sha256": "06c79ed86bf49fdc3dabafc779a6d377412a051228ed65bbf6bf4f084981d118",
+    "target": "x86_64-unknown-linux-gnu",
+    "scope": "source-resolution-normal-and-build-default-features",
+    "producer_binary_reproduced": false
+  },
+  {
+    "name": "pydantic-core",
+    "rust": "1.99.0",
+    "returncode": 0,
+    "lines": 192,
+    "lock_unchanged": true,
+    "stderr_tail": "",
+    "unique_package_versions": 86,
+    "tree_sha256": "db3e7273122d653ec7b5c65cdf5be3dd7d2712ff5c9f81c5fd0efe50eb4e74c1",
+    "target": "x86_64-unknown-linux-gnu",
+    "scope": "source-resolution-normal-and-build-default-features",
+    "producer_binary_reproduced": false
+  },
+  {
+    "name": "rpds-py",
+    "rust": "1.99.0",
+    "returncode": 0,
+    "lines": 29,
+    "lock_unchanged": true,
+    "stderr_tail": "",
+    "unique_package_versions": 18,
+    "tree_sha256": "7be9904c9e7016f71d6b73556a3718c5ff13a0bbd05fca593f319cb56847d36b",
+    "target": "x86_64-unknown-linux-gnu",
+    "scope": "source-resolution-normal-and-build-default-features",
+    "producer_binary_reproduced": false
+  }
+]

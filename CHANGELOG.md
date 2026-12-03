@@ -1,5 +1,20 @@
 # Журнал изменений
 
+## 2026-12-03 — PM-023/024: sources, проверяемая передача и локальный запуск
+
+- Восстановлены пять недостающих jsonschema workspace manifests; добавлены
+  проверка архивов и полный перечень сравнений с историческим sdist.
+- Три Linux Cargo graphs разрешены offline/locked с первоначальными locks;
+  source resolution отделено от недоказанного producer binary provenance.
+- Собран единый комплект семи компонентов, 633 файла / 2 386 851 295 байт,
+  standalone integrity verifier прошёл на Windows и Linux без сети.
+- Добавлены повторяемый start_local_pilot.ps1 и START_HERE; повтор start
+  сохраняет контейнеры. Первый Compose up пересоздал db/proxy, прежние
+  volumes/образы/БД сохранены. Вход, данные и HTTP/HTTPS проверены.
+- 35 новых тестов, Ruff/format/mypy138 PASS. Полный CI записывается отдельно.
+- Записан новый изолированный Web/API/два Python-бота сценарий для презентации.
+  Не закрыты Android, полный L2, внешняя/личная приёмка и native/build gaps.
+
 ## 2026-11-30 · PM-023-ALPATTR — проверяемая атрибуция Alpine
 
 - Сохранены решения по четырём пакетам, точные aports revisions/inputs и ограниченный обзор родительских каталогов. Найдено netbase 6.4 copyright только для двух совпадающих source/runtime файлов; все четыре package-level gaps остаются открытыми.

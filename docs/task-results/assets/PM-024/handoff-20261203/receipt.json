@@ -1,0 +1,18 @@
+{
+  "result": "PASS",
+  "files": 633,
+  "bytes": 2386851295,
+  "coverage_state": "partial",
+  "open_items": [
+    "alpine-package-attribution",
+    "producer-native-binary-provenance",
+    "nested-vendor-attribution",
+    "remaining-build-source-inputs",
+    "remaining-library-replacements-and-full-rebuild",
+    "full-offline-toolchain-bootstrap",
+    "android-and-widget-device-acceptance",
+    "full-L2-on-idle-host",
+    "owner-acceptance-and-external-deployment"
+  ],
+  "manifest_sha256": "574dc7d1679a20cfb92925e1c4bfea15634ad29493c4a0bb8887b022c5c91485"
+}

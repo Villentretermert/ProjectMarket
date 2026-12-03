@@ -1,0 +1,29 @@
+rpds-py v2026.9.1 (/work/projects/rpds_py-2026.9.1)|
+archery v1.2.3|triomphe
+triomphe v0.1.16|
+pyo3 v0.29.3|default,extension-module,macros,pyo3-macros
+libc v0.2.177|default,std
+once_cell v1.21.3|alloc,default,race,std
+pyo3-ffi v0.29.3|default,extension-module
+libc v0.2.177|default,std
+pyo3-build-config v0.29.3|default,extension-module
+target-lexicon v0.13.3|default
+target-lexicon v0.13.3|default
+pyo3-macros v0.29.3 (proc-macro)|
+proc-macro2 v1.0.103|proc-macro
+unicode-ident v1.0.22|
+pyo3-macros-backend v0.29.3|
+heck v0.5.0|
+proc-macro2 v1.0.103|proc-macro (*)
+quote v1.0.42|default,proc-macro
+proc-macro2 v1.0.103|proc-macro (*)
+syn v2.0.111|clone-impls,default,derive,extra-traits,full,parsing,printing,proc-macro,visit-mut
+proc-macro2 v1.0.103|proc-macro (*)
+quote v1.0.42|default,proc-macro (*)
+unicode-ident v1.0.22|
+quote v1.0.42|default,proc-macro (*)
+syn v2.0.111|clone-impls,default,derive,extra-traits,full,parsing,printing,proc-macro,visit-mut (*)
+pyo3-build-config v0.29.3|default,extension-module (*)
+rpds v1.2.1|default,std
+archery v1.2.3|triomphe (*)
+smallvec v1.15.1|const_generics

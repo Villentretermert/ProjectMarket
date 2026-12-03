@@ -1,0 +1,75 @@
+{
+  "result": "PASS",
+  "date": "2026-12-03",
+  "services": [
+    {
+      "service": "db",
+      "healthy": true,
+      "restart": "unless-stopped",
+      "image_id": "sha256:07aa878e696f9eca7e46515ba052c6f80f1372d09686cfb7b71ba49054b5a52f"
+    },
+    {
+      "service": "api",
+      "healthy": true,
+      "restart": "unless-stopped",
+      "image_id": "sha256:97570a3fc6ce9a11509b589c33c55ab8e01e75045c582046d1b616d4adbd53b8"
+    },
+    {
+      "service": "maintenance",
+      "healthy": true,
+      "restart": "unless-stopped",
+      "image_id": "sha256:97570a3fc6ce9a11509b589c33c55ab8e01e75045c582046d1b616d4adbd53b8"
+    },
+    {
+      "service": "proxy",
+      "healthy": true,
+      "restart": "unless-stopped",
+      "image_id": "sha256:031c3f1f15156d1a0054dbe3328220c81ca0090b9dab5384fd0210d88672164b"
+    }
+  ],
+  "http": {
+    "http://127.0.0.1:19000/health/live": 200,
+    "http://127.0.0.1:19000/health/ready": 200,
+    "http://127.0.0.1:19000/app/": 200,
+    "https://localhost:8443/health/live": 200,
+    "https://localhost:8443/health/ready": 200,
+    "https://localhost:8443/app/": 200
+  },
+  "tls_ca_verified": true,
+  "bots_last_cycle": {
+    "catalog": {
+      "bot": "catalog",
+      "source": "catalog",
+      "products": 4,
+      "handled": 0,
+      "unresolved_in_first_page": 0
+    },
+    "news": {
+      "bot": "news",
+      "source": "news",
+      "feed_entries": 30,
+      "news_blocks": 5,
+      "dated_entries": 30
+    }
+  },
+  "browser": {
+    "result": "PASS",
+    "existing_demo_login": true,
+    "my_space": true,
+    "product_visible": true,
+    "meduza_source": true,
+    "live": true,
+    "layouts_unchanged": true,
+    "logout": true,
+    "page_errors": [],
+    "browser": "158.0.4370.45"
+  },
+  "existing_database_and_layouts_preserved": true,
+  "core_containers_recreated": [
+    "db",
+    "proxy"
+  ],
+  "existing_volumes_retained": true,
+  "subsequent_start_uses_no_recreate": true,
+  "new_purchase_requests_created_by_checks": false
+}

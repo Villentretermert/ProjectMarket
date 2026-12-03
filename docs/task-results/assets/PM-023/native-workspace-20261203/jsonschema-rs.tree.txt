@@ -1,0 +1,536 @@
+jsonschema-py v0.57.1 (/work/projects/jsonschema_rs-0.57.1/crates/jsonschema-py)|
+ahash v0.8.12|default,getrandom,runtime-rng,serde,std
+cfg-if v1.0.5|
+getrandom v0.3.4|
+cfg-if v1.0.5|
+libc v0.2.189|default,std
+once_cell v1.21.4|alloc,default,race,std
+serde v1.0.229|alloc,default,derive,serde_derive,std
+serde_core v1.0.229|alloc,result,std
+serde_derive v1.0.229 (proc-macro)|default
+proc-macro2 v1.0.107|default,proc-macro
+unicode-ident v1.0.26|
+quote v1.0.47|default,proc-macro
+proc-macro2 v1.0.107|default,proc-macro (*)
+syn v3.0.6|clone-impls,default,derive,extra-traits,fold,parsing,printing,proc-macro,visit
+proc-macro2 v1.0.107|default,proc-macro (*)
+quote v1.0.47|default,proc-macro (*)
+unicode-ident v1.0.26|
+zerocopy v0.8.57|simd
+version_check v0.9.5|
+jsonschema v0.57.0 (/work/projects/jsonschema_rs-0.57.1/crates/jsonschema)|arbitrary-precision,default,idna,macros,pyo3,reqwest,resolve-file,resolve-http,tls-aws-lc-rs
+ahash v0.8.12|default,getrandom,runtime-rng,serde,std (*)
+bytecount v0.6.9|runtime-dispatch-simd
+data-encoding v2.11.1|alloc,default,std
+email_address v0.2.9|default,serde,serde_support
+serde v1.0.229|alloc,default,derive,serde_derive,std (*)
+fancy-regex v0.19.2|default,perf,std,unicode,variable-lookbehinds
+bit-set v0.8.0|std
+bit-vec v0.8.0|std
+regex-automata v0.4.18|alloc,dfa-onepass,dfa-search,hybrid,meta,nfa,nfa-backtrack,nfa-pikevm,nfa-thompson,perf,perf-inline,perf-literal,perf-literal-multisubstring,perf-literal-substring,std,syntax,unicode,unicode-age,unicode-bool,unicode-case,unicode-gencat,unicode-perl,unicode-script,unicode-segment,unicode-word-boundary
+aho-corasick v1.1.5|perf-literal,std
+memchr v2.8.3|alloc,default,std
+memchr v2.8.3|alloc,default,std
+regex-syntax v0.8.11|default,std,unicode,unicode-age,unicode-bool,unicode-case,unicode-gencat,unicode-perl,unicode-script,unicode-segment
+regex-syntax v0.8.11|default,std,unicode,unicode-age,unicode-bool,unicode-case,unicode-gencat,unicode-perl,unicode-script,unicode-segment
+fraction v0.17.0|num-bigint,with-bigint
+num v0.4.3|num-bigint,std
+num-bigint v0.4.8|default,std
+num-integer v0.1.47|i128,std
+num-traits v0.2.19|default,i128,std
+autocfg v1.5.1|
+num-traits v0.2.19|default,i128,std (*)
+num-complex v0.4.6|std
+num-traits v0.2.19|default,i128,std (*)
+num-integer v0.1.47|i128,std (*)
+num-iter v0.1.46|i128,std
+num-integer v0.1.47|i128,std (*)
+num-traits v0.2.19|default,i128,std (*)
+num-rational v0.4.2|num-bigint,num-bigint-std,std
+num-bigint v0.4.8|default,std (*)
+num-integer v0.1.47|i128,std (*)
+num-traits v0.2.19|default,i128,std (*)
+num-traits v0.2.19|default,i128,std (*)
+num-bigint v0.4.8|default,std (*)
+idna v1.1.0|alloc,compiled_data,default,std
+idna_adapter v1.2.0|compiled_data
+icu_normalizer v1.5.0|compiled_data,default
+displaydoc v0.2.7 (proc-macro)|
+proc-macro2 v1.0.107|default,proc-macro (*)
+quote v1.0.47|default,proc-macro (*)
+syn v3.0.6|clone-impls,default,derive,extra-traits,fold,parsing,printing,proc-macro,visit (*)
+icu_collections v1.5.0|
+displaydoc v0.2.7 (proc-macro)| (*)
+yoke v0.7.5|alloc,default,derive,zerofrom
+stable_deref_trait v1.2.1|alloc
+yoke-derive v0.7.5 (proc-macro)|
+proc-macro2 v1.0.107|default,proc-macro (*)
+quote v1.0.47|default,proc-macro (*)
+syn v2.0.119|clone-impls,default,derive,extra-traits,fold,full,parsing,printing,proc-macro,visit,visit-mut
+proc-macro2 v1.0.107|default,proc-macro (*)
+quote v1.0.47|default,proc-macro (*)
+unicode-ident v1.0.26|
+synstructure v0.13.2|default,proc-macro
+proc-macro2 v1.0.107|default,proc-macro (*)
+quote v1.0.47|default,proc-macro (*)
+syn v2.0.119|clone-impls,default,derive,extra-traits,fold,full,parsing,printing,proc-macro,visit,visit-mut (*)
+zerofrom v0.1.8|alloc,derive
+zerofrom-derive v0.1.8 (proc-macro)|
+proc-macro2 v1.0.107|default,proc-macro (*)
+quote v1.0.47|default,proc-macro (*)
+syn v3.0.6|clone-impls,default,derive,extra-traits,fold,parsing,printing,proc-macro,visit (*)
+synstructure v0.14.0|default,proc-macro
+proc-macro2 v1.0.107|default,proc-macro (*)
+quote v1.0.47|default,proc-macro (*)
+syn v3.0.6|clone-impls,default,derive,extra-traits,fold,parsing,printing,proc-macro,visit (*)
+zerofrom v0.1.8|alloc,derive (*)
+zerovec v0.10.4|derive,yoke
+yoke v0.7.5|alloc,default,derive,zerofrom (*)
+zerofrom v0.1.8|alloc,derive (*)
+zerovec-derive v0.10.4 (proc-macro)|
+proc-macro2 v1.0.107|default,proc-macro (*)
+quote v1.0.47|default,proc-macro (*)
+syn v2.0.119|clone-impls,default,derive,extra-traits,fold,full,parsing,printing,proc-macro,visit,visit-mut (*)
+icu_normalizer_data v1.5.1|
+icu_properties v1.5.1|compiled_data,default
+displaydoc v0.2.7 (proc-macro)| (*)
+icu_collections v1.5.0| (*)
+icu_locid_transform v1.5.0|compiled_data
+displaydoc v0.2.7 (proc-macro)| (*)
+icu_locid v1.5.0|zerovec
+displaydoc v0.2.7 (proc-macro)| (*)
+litemap v0.7.4|alloc
+tinystr v0.7.6|alloc,zerovec
+displaydoc v0.2.7 (proc-macro)| (*)
+zerovec v0.10.4|derive,yoke (*)
+writeable v0.5.5|
+zerovec v0.10.4|derive,yoke (*)
+icu_locid_transform_data v1.5.1|
+icu_provider v1.5.0|macros
+displaydoc v0.2.7 (proc-macro)| (*)
+icu_locid v1.5.0|zerovec (*)
+icu_provider_macros v1.5.0 (proc-macro)|
+proc-macro2 v1.0.107|default,proc-macro (*)
+quote v1.0.47|default,proc-macro (*)
+syn v2.0.119|clone-impls,default,derive,extra-traits,fold,full,parsing,printing,proc-macro,visit,visit-mut (*)
+stable_deref_trait v1.2.1|alloc
+tinystr v0.7.6|alloc,zerovec (*)
+writeable v0.5.5|
+yoke v0.7.5|alloc,default,derive,zerofrom (*)
+zerofrom v0.1.8|alloc,derive (*)
+zerovec v0.10.4|derive,yoke (*)
+tinystr v0.7.6|alloc,zerovec (*)
+zerovec v0.10.4|derive,yoke (*)
+icu_properties_data v1.5.1|
+icu_provider v1.5.0|macros (*)
+tinystr v0.7.6|alloc,zerovec (*)
+zerovec v0.10.4|derive,yoke (*)
+icu_provider v1.5.0|macros (*)
+smallvec v1.16.1|const_generics,const_new
+utf16_iter v1.0.5|
+utf8_iter v1.0.4|
+write16 v1.0.0|alloc
+zerovec v0.10.4|derive,yoke (*)
+icu_properties v1.5.1|compiled_data,default (*)
+smallvec v1.16.1|const_generics,const_new
+utf8_iter v1.0.4|
+itoa v1.0.18|
+jsonschema-macros v0.57.0 (proc-macro) (/work/projects/jsonschema_rs-0.57.1/crates/jsonschema-macros)|arbitrary-precision,float-roundtrip
+jsonschema-macros-core v0.57.0 (/work/projects/jsonschema_rs-0.57.1/crates/jsonschema-macros-core)|arbitrary-precision,float-roundtrip
+fancy-regex v0.19.2|default,perf,std,unicode,variable-lookbehinds
+bit-set v0.8.0|std
+bit-vec v0.8.0|std
+regex-automata v0.4.18|alloc,dfa-onepass,dfa-search,hybrid,meta,nfa,nfa-backtrack,nfa-pikevm,nfa-thompson,perf,perf-inline,perf-literal,perf-literal-multisubstring,perf-literal-substring,std,syntax,unicode,unicode-age,unicode-bool,unicode-case,unicode-gencat,unicode-perl,unicode-script,unicode-segment,unicode-word-boundary
+aho-corasick v1.1.5|perf-literal,std
+memchr v2.8.3|alloc,std
+memchr v2.8.3|alloc,std
+regex-syntax v0.8.11|default,std,unicode,unicode-age,unicode-bool,unicode-case,unicode-gencat,unicode-perl,unicode-script,unicode-segment
+regex-syntax v0.8.11|default,std,unicode,unicode-age,unicode-bool,unicode-case,unicode-gencat,unicode-perl,unicode-script,unicode-segment
+indexmap v2.11.4|default,std
+equivalent v1.0.2|
+hashbrown v0.16.1|
+jsonschema-regex v0.57.0 (/work/projects/jsonschema_rs-0.57.1/crates/jsonschema-regex)|
+regex-syntax v0.8.11|default,std,unicode,unicode-age,unicode-bool,unicode-case,unicode-gencat,unicode-perl,unicode-script,unicode-segment
+percent-encoding v2.3.2|alloc,default,std
+proc-macro-crate v3.4.0|
+toml_edit v0.23.10+spec-1.0.0|parse
+indexmap v2.11.4|default,std (*)
+toml_datetime v0.7.5+spec-1.1.0|alloc,default,std
+toml_parser v1.0.10+spec-1.1.0|alloc,default,std
+winnow v1.0.4|
+winnow v0.7.15|alloc,default,std
+proc-macro2 v1.0.107|default,proc-macro (*)
+quote v1.0.47|default,proc-macro (*)
+referencing v0.57.0 (/work/projects/jsonschema_rs-0.57.1/crates/jsonschema-referencing)|default
+ahash v0.8.12|default,getrandom,runtime-rng,serde,std
+cfg-if v1.0.5|
+getrandom v0.3.4|
+cfg-if v1.0.5|
+libc v0.2.189|default,std
+once_cell v1.21.4|alloc,race
+serde v1.0.229|alloc,default,serde_derive,std
+serde_core v1.0.229|alloc,result,std
+serde_derive v1.0.229 (proc-macro)|default (*)
+zerocopy v0.8.57|simd
+version_check v0.9.5|
+fluent-uri v0.4.1|alloc,default,impl-error,serde,std
+borrow-or-share v0.2.4|alloc
+ref-cast v1.0.27|
+ref-cast-impl v1.0.27 (proc-macro)|
+proc-macro2 v1.0.107|default,proc-macro (*)
+quote v1.0.47|default,proc-macro (*)
+syn v3.0.6|clone-impls,default,derive,extra-traits,fold,parsing,printing,proc-macro,visit (*)
+serde v1.0.229|alloc,default,serde_derive,std (*)
+hashbrown v0.17.1|allocator-api2,default,default-hasher,equivalent,inline-more,raw-entry
+allocator-api2 v0.2.21|alloc
+equivalent v1.0.2|
+foldhash v0.2.0|
+itoa v1.0.18|
+micromap v0.3.0|default
+parking_lot v0.12.5|default
+lock_api v0.4.14|atomic_usize,default
+scopeguard v1.2.0|
+parking_lot_core v0.9.12|
+cfg-if v1.0.5|
+libc v0.2.189|default,std
+smallvec v1.16.1|const_generics
+percent-encoding v2.3.2|alloc,default,std
+serde_json v1.0.151|arbitrary_precision,default,float_roundtrip,std
+itoa v1.0.18|
+memchr v2.8.3|alloc,std
+serde_core v1.0.229|alloc,result,std
+zmij v1.0.23|
+regex v1.13.1|default,perf,perf-backtrack,perf-cache,perf-dfa,perf-inline,perf-literal,perf-onepass,std,unicode,unicode-age,unicode-bool,unicode-case,unicode-gencat,unicode-perl,unicode-script,unicode-segment
+aho-corasick v1.1.5|perf-literal,std (*)
+memchr v2.8.3|alloc,std
+regex-automata v0.4.18|alloc,dfa-onepass,dfa-search,hybrid,meta,nfa,nfa-backtrack,nfa-pikevm,nfa-thompson,perf,perf-inline,perf-literal,perf-literal-multisubstring,perf-literal-substring,std,syntax,unicode,unicode-age,unicode-bool,unicode-case,unicode-gencat,unicode-perl,unicode-script,unicode-segment,unicode-word-boundary (*)
+regex-syntax v0.8.11|default,std,unicode,unicode-age,unicode-bool,unicode-case,unicode-gencat,unicode-perl,unicode-script,unicode-segment
+serde_json v1.0.151|arbitrary_precision,default,float_roundtrip,std (*)
+syn v2.0.119|clone-impls,default,derive,extra-traits,fold,full,parsing,printing,proc-macro,visit,visit-mut (*)
+proc-macro2 v1.0.107|default,proc-macro (*)
+jsonschema-regex v0.57.0 (/work/projects/jsonschema_rs-0.57.1/crates/jsonschema-regex)|
+regex-syntax v0.8.11|default,std,unicode,unicode-age,unicode-bool,unicode-case,unicode-gencat,unicode-perl,unicode-script,unicode-segment
+jsonschema-value v0.57.0 (/work/projects/jsonschema_rs-0.57.1/crates/jsonschema-value)|arbitrary-precision,default,macros,pyo3,serde_json
+ahash v0.8.12|default,getrandom,runtime-rng,serde,std (*)
+bytecount v0.6.9|runtime-dispatch-simd
+fraction v0.17.0|num-bigint,with-bigint (*)
+num-bigint v0.4.8|default,std (*)
+num-cmp v0.1.0|
+num-traits v0.2.19|default,i128,std (*)
+pyo3 v0.29.2|abi3,abi3-py310,abi3-py311,abi3-py312,abi3-py313,abi3-py314,abi3-py315,default,extension-module,macros,pyo3-macros
+libc v0.2.189|default,std
+once_cell v1.21.4|alloc,default,race,std
+pyo3-ffi v0.29.2|abi3,abi3-py310,abi3-py311,abi3-py312,abi3-py313,abi3-py314,abi3-py315,default,extension-module
+libc v0.2.189|default,std
+pyo3-build-config v0.29.2|default,extension-module,resolve-config
+target-lexicon v0.13.5|default
+target-lexicon v0.13.5|default
+pyo3-macros v0.29.2 (proc-macro)|
+proc-macro2 v1.0.107|default,proc-macro (*)
+pyo3-macros-backend v0.29.2|
+heck v0.5.0|
+proc-macro2 v1.0.107|default,proc-macro (*)
+quote v1.0.47|default,proc-macro (*)
+syn v2.0.119|clone-impls,default,derive,extra-traits,fold,full,parsing,printing,proc-macro,visit,visit-mut (*)
+quote v1.0.47|default,proc-macro (*)
+syn v2.0.119|clone-impls,default,derive,extra-traits,fold,full,parsing,printing,proc-macro,visit,visit-mut (*)
+pyo3-build-config v0.29.2|default,extension-module,resolve-config (*)
+serde_json v1.0.151|arbitrary_precision,default,float_roundtrip,std
+itoa v1.0.18|
+memchr v2.8.3|alloc,default,std
+serde_core v1.0.229|alloc,result,std
+zmij v1.0.23|
+zmij v1.0.23|
+num-bigint v0.4.8|default,std (*)
+num-cmp v0.1.0|
+num-traits v0.2.19|default,i128,std (*)
+percent-encoding v2.3.2|alloc,default,std
+referencing v0.57.0 (/work/projects/jsonschema_rs-0.57.1/crates/jsonschema-referencing)|default
+ahash v0.8.12|default,getrandom,runtime-rng,serde,std (*)
+fluent-uri v0.4.1|alloc,default,impl-error,serde,std
+borrow-or-share v0.2.4|alloc
+ref-cast v1.0.27|
+ref-cast-impl v1.0.27 (proc-macro)| (*)
+serde v1.0.229|alloc,default,derive,serde_derive,std (*)
+hashbrown v0.17.1|allocator-api2,default,default-hasher,equivalent,inline-more,raw-entry
+allocator-api2 v0.2.21|alloc
+equivalent v1.0.2|
+foldhash v0.2.0|
+itoa v1.0.18|
+micromap v0.3.0|default
+parking_lot v0.12.5|default
+lock_api v0.4.14|atomic_usize,default
+scopeguard v1.2.0|
+parking_lot_core v0.9.12|
+cfg-if v1.0.5|
+libc v0.2.189|default,std
+smallvec v1.16.1|const_generics,const_new
+percent-encoding v2.3.2|alloc,default,std
+serde_json v1.0.151|arbitrary_precision,default,float_roundtrip,std (*)
+regex v1.13.1|default,perf,perf-backtrack,perf-cache,perf-dfa,perf-inline,perf-literal,perf-onepass,std,unicode,unicode-age,unicode-bool,unicode-case,unicode-gencat,unicode-perl,unicode-script,unicode-segment
+aho-corasick v1.1.5|perf-literal,std (*)
+memchr v2.8.3|alloc,default,std
+regex-automata v0.4.18|alloc,dfa-onepass,dfa-search,hybrid,meta,nfa,nfa-backtrack,nfa-pikevm,nfa-thompson,perf,perf-inline,perf-literal,perf-literal-multisubstring,perf-literal-substring,std,syntax,unicode,unicode-age,unicode-bool,unicode-case,unicode-gencat,unicode-perl,unicode-script,unicode-segment,unicode-word-boundary (*)
+regex-syntax v0.8.11|default,std,unicode,unicode-age,unicode-bool,unicode-case,unicode-gencat,unicode-perl,unicode-script,unicode-segment
+reqwest v0.13.3|__rustls,__tls,blocking,http2,json,rustls-no-provider
+base64 v0.22.1|alloc,default,std
+bytes v1.12.1|default,std
+futures-channel v0.3.34|alloc,default,futures-sink,sink,std
+futures-core v0.3.34|alloc,default,std
+futures-sink v0.3.34|alloc,default,std
+futures-core v0.3.34|alloc,default,std
+futures-util v0.3.34|alloc,futures-io,futures-sink,io,memchr,sink,slab,std
+futures-core v0.3.34|alloc,default,std
+futures-io v0.3.34|std
+futures-sink v0.3.34|alloc,default,std
+futures-task v0.3.34|alloc,std
+memchr v2.8.3|alloc,default,std
+pin-project-lite v0.2.17|
+slab v0.4.12|default,std
+h2 v0.4.19|
+atomic-waker v1.1.2|
+bytes v1.12.1|default,std
+fnv v1.0.7|default,std
+futures-core v0.3.34|alloc,default,std
+futures-sink v0.3.34|alloc,default,std
+http v1.5.0|default,std
+bytes v1.12.1|default,std
+itoa v1.0.18|
+indexmap v2.11.4|default,std
+equivalent v1.0.2|
+hashbrown v0.16.1|
+slab v0.4.12|default,std
+tokio v1.53.1|bytes,default,io-util,libc,mio,net,rt,socket2,sync,time
+bytes v1.12.1|default,std
+libc v0.2.189|default,std
+mio v1.2.3|net,os-ext,os-poll
+libc v0.2.189|default,std
+pin-project-lite v0.2.17|
+socket2 v0.6.5|all
+libc v0.2.189|default,std
+tokio-util v0.7.19|codec,default,io,libc
+bytes v1.12.1|default,std
+futures-core v0.3.34|alloc,default,std
+futures-sink v0.3.34|alloc,default,std
+libc v0.2.189|default,std
+pin-project-lite v0.2.17|
+tokio v1.53.1|bytes,default,io-util,libc,mio,net,rt,socket2,sync,time (*)
+tracing v0.1.44|std
+pin-project-lite v0.2.17|
+tracing-core v0.1.36|once_cell,std
+once_cell v1.21.4|alloc,default,race,std
+http v1.5.0|default,std (*)
+http-body v1.1.0|
+bytes v1.12.1|default,std
+http v1.5.0|default,std (*)
+http-body-util v0.1.5|default
+bytes v1.12.1|default,std
+futures-core v0.3.34|alloc,default,std
+http v1.5.0|default,std (*)
+http-body v1.1.0| (*)
+pin-project-lite v0.2.17|
+hyper v1.11.1|client,default,http1,http2
+atomic-waker v1.1.2|
+bytes v1.12.1|default,std
+futures-channel v0.3.34|alloc,default,futures-sink,sink,std (*)
+futures-core v0.3.34|alloc,default,std
+h2 v0.4.19| (*)
+http v1.5.0|default,std (*)
+http-body v1.1.0| (*)
+httparse v1.10.1|default,std
+itoa v1.0.18|
+pin-project-lite v0.2.17|
+smallvec v1.16.1|const_generics,const_new
+tokio v1.53.1|bytes,default,io-util,libc,mio,net,rt,socket2,sync,time (*)
+want v0.3.1|
+try-lock v0.2.5|
+hyper-rustls v0.27.7|http1,http2,tls12
+http v1.5.0|default,std (*)
+hyper v1.11.1|client,default,http1,http2 (*)
+hyper-util v0.1.20|client,client-legacy,client-proxy,default,http1,http2,tokio
+base64 v0.22.1|alloc,default,std
+bytes v1.12.1|default,std
+futures-channel v0.3.34|alloc,default,futures-sink,sink,std (*)
+futures-util v0.3.34|alloc,futures-io,futures-sink,io,memchr,sink,slab,std (*)
+http v1.5.0|default,std (*)
+http-body v1.1.0| (*)
+hyper v1.11.1|client,default,http1,http2 (*)
+ipnet v2.12.2|default,std
+libc v0.2.189|default,std
+percent-encoding v2.3.2|alloc,default,std
+pin-project-lite v0.2.17|
+socket2 v0.6.5|all (*)
+tokio v1.53.1|bytes,default,io-util,libc,mio,net,rt,socket2,sync,time (*)
+tower-service v0.3.3|
+tracing v0.1.44|std (*)
+rustls v0.23.45|aws-lc-rs,aws_lc_rs,std,tls12
+aws-lc-rs v1.18.1|aws-lc-sys,prebuilt-nasm
+aws-lc-sys v0.45.0|prebuilt-nasm
+cc v1.4.7|parallel
+find-msvc-tools v0.1.13|
+jobserver v0.1.34|
+libc v0.2.189|default,std
+libc v0.2.189|default,std
+shlex v2.0.1|default,std
+cmake v0.1.58|
+cc v1.4.7|parallel (*)
+dunce v1.0.5|
+fs_extra v1.3.0|
+pkg-config v0.3.34|
+zeroize v1.8.2|alloc,default
+once_cell v1.21.4|alloc,default,race,std
+rustls-pki-types v1.15.1|alloc,default,std
+zeroize v1.8.2|alloc,default
+rustls-webpki v0.103.15|alloc,aws-lc-rs,std
+aws-lc-rs v1.18.1|aws-lc-sys,prebuilt-nasm (*)
+rustls-pki-types v1.15.1|alloc,default,std (*)
+untrusted v0.9.0|
+subtle v2.6.1|
+zeroize v1.8.2|alloc,default
+rustls-pki-types v1.15.1|alloc,default,std (*)
+tokio v1.53.1|bytes,default,io-util,libc,mio,net,rt,socket2,sync,time (*)
+tokio-rustls v0.26.5|tls12
+rustls v0.23.45|aws-lc-rs,aws_lc_rs,std,tls12 (*)
+tokio v1.53.1|bytes,default,io-util,libc,mio,net,rt,socket2,sync,time (*)
+tower-service v0.3.3|
+hyper-util v0.1.20|client,client-legacy,client-proxy,default,http1,http2,tokio (*)
+log v0.4.34|
+percent-encoding v2.3.2|alloc,default,std
+pin-project-lite v0.2.17|
+rustls v0.23.45|aws-lc-rs,aws_lc_rs,std,tls12 (*)
+rustls-pki-types v1.15.1|alloc,default,std (*)
+rustls-platform-verifier v0.6.2|
+log v0.4.34|
+rustls v0.23.45|aws-lc-rs,aws_lc_rs,std,tls12 (*)
+rustls-native-certs v0.8.4|
+openssl-probe v0.2.1|
+rustls-pki-types v1.15.1|alloc,default,std (*)
+rustls-webpki v0.103.15|alloc,aws-lc-rs,std (*)
+serde v1.0.229|alloc,default,derive,serde_derive,std (*)
+serde_json v1.0.151|arbitrary_precision,default,float_roundtrip,std (*)
+sync_wrapper v1.0.2|futures,futures-core
+futures-core v0.3.34|alloc,default,std
+tokio v1.53.1|bytes,default,io-util,libc,mio,net,rt,socket2,sync,time (*)
+tokio-rustls v0.26.5|tls12 (*)
+tower v0.5.3|futures-core,futures-util,pin-project-lite,retry,sync_wrapper,timeout,tokio,util
+futures-core v0.3.34|alloc,default,std
+futures-util v0.3.34|alloc,futures-io,futures-sink,io,memchr,sink,slab,std (*)
+pin-project-lite v0.2.17|
+sync_wrapper v1.0.2|futures,futures-core (*)
+tokio v1.53.1|bytes,default,io-util,libc,mio,net,rt,socket2,sync,time (*)
+tower-layer v0.3.3|
+tower-service v0.3.3|
+tower-http v0.6.11|follow-redirect,futures-util,tower
+bitflags v2.13.2|
+bytes v1.12.1|default,std
+futures-util v0.3.34|alloc,futures-io,futures-sink,io,memchr,sink,slab,std (*)
+http v1.5.0|default,std (*)
+http-body v1.1.0| (*)
+pin-project-lite v0.2.17|
+tower v0.5.3|futures-core,futures-util,pin-project-lite,retry,sync_wrapper,timeout,tokio,util (*)
+tower-layer v0.3.3|
+tower-service v0.3.3|
+url v2.5.8|default,std
+form_urlencoded v1.2.2|alloc,std
+percent-encoding v2.3.2|alloc,default,std
+idna v1.1.0|alloc,compiled_data,default,std (*)
+percent-encoding v2.3.2|alloc,default,std
+tower-service v0.3.3|
+url v2.5.8|default,std (*)
+rustls v0.23.45|aws-lc-rs,aws_lc_rs,std,tls12 (*)
+serde v1.0.229|alloc,default,derive,serde_derive,std (*)
+serde_json v1.0.151|arbitrary_precision,default,float_roundtrip,std (*)
+strum v0.28.0|default,derive,std,strum_macros
+strum_macros v0.28.0 (proc-macro)|
+heck v0.5.0|
+proc-macro2 v1.0.107|default,proc-macro (*)
+quote v1.0.47|default,proc-macro (*)
+syn v2.0.119|clone-impls,default,derive,extra-traits,fold,full,parsing,printing,proc-macro,visit,visit-mut (*)
+unicode-general-category v1.1.0|
+uuid-simd v0.8.0|alloc,detect,std
+outref v0.5.2|
+vsimd v0.8.0|alloc,detect,std
+pyo3 v0.29.2|abi3,abi3-py310,abi3-py311,abi3-py312,abi3-py313,abi3-py314,abi3-py315,default,extension-module,macros,pyo3-macros (*)
+pyo3-built v0.6.0|
+serde v1.0.229|alloc,default,derive,serde_derive,std (*)
+serde_json v1.0.151|arbitrary_precision,default,float_roundtrip,std (*)
+zmij v1.0.23|
+built v0.8.1|cargo-lock,chrono
+cargo-lock v11.1.0|
+semver v1.0.28|default,serde,std
+serde_core v1.0.229|alloc,result,std
+serde v1.0.229|alloc,default,serde_derive,std (*)
+toml v1.0.7+spec-1.1.0|default,display,parse,serde,std
+serde_core v1.0.229|alloc,result,std
+serde_spanned v1.0.4|alloc,serde,std
+serde_core v1.0.229|alloc,result,std
+toml_datetime v1.0.1+spec-1.1.0|alloc,serde,std
+serde_core v1.0.229|alloc,result,std
+toml_parser v1.0.10+spec-1.1.0|alloc,default,std (*)
+toml_writer v1.0.7+spec-1.1.0|alloc,std
+winnow v1.0.4|
+url v2.5.8|default,std
+form_urlencoded v1.2.2|alloc,std
+percent-encoding v2.3.2|alloc,default,std
+idna v1.1.0|alloc,compiled_data,std
+idna_adapter v1.2.0|compiled_data
+icu_normalizer v1.5.0|compiled_data,default
+displaydoc v0.2.7 (proc-macro)| (*)
+icu_collections v1.5.0|
+displaydoc v0.2.7 (proc-macro)| (*)
+yoke v0.7.5|alloc,default,derive,zerofrom
+stable_deref_trait v1.2.1|alloc
+yoke-derive v0.7.5 (proc-macro)| (*)
+zerofrom v0.1.8|alloc,derive
+zerofrom-derive v0.1.8 (proc-macro)| (*)
+zerofrom v0.1.8|alloc,derive (*)
+zerovec v0.10.4|derive,yoke
+yoke v0.7.5|alloc,default,derive,zerofrom (*)
+zerofrom v0.1.8|alloc,derive (*)
+zerovec-derive v0.10.4 (proc-macro)| (*)
+icu_normalizer_data v1.5.1|
+icu_properties v1.5.1|compiled_data,default
+displaydoc v0.2.7 (proc-macro)| (*)
+icu_collections v1.5.0| (*)
+icu_locid_transform v1.5.0|compiled_data
+displaydoc v0.2.7 (proc-macro)| (*)
+icu_locid v1.5.0|zerovec
+displaydoc v0.2.7 (proc-macro)| (*)
+litemap v0.7.4|alloc
+tinystr v0.7.6|alloc,zerovec
+displaydoc v0.2.7 (proc-macro)| (*)
+zerovec v0.10.4|derive,yoke (*)
+writeable v0.5.5|
+zerovec v0.10.4|derive,yoke (*)
+icu_locid_transform_data v1.5.1|
+icu_provider v1.5.0|macros
+displaydoc v0.2.7 (proc-macro)| (*)
+icu_locid v1.5.0|zerovec (*)
+icu_provider_macros v1.5.0 (proc-macro)| (*)
+stable_deref_trait v1.2.1|alloc
+tinystr v0.7.6|alloc,zerovec (*)
+writeable v0.5.5|
+yoke v0.7.5|alloc,default,derive,zerofrom (*)
+zerofrom v0.1.8|alloc,derive (*)
+zerovec v0.10.4|derive,yoke (*)
+tinystr v0.7.6|alloc,zerovec (*)
+zerovec v0.10.4|derive,yoke (*)
+icu_properties_data v1.5.1|
+icu_provider v1.5.0|macros (*)
+tinystr v0.7.6|alloc,zerovec (*)
+zerovec v0.10.4|derive,yoke (*)
+icu_provider v1.5.0|macros (*)
+smallvec v1.16.1|const_generics
+utf16_iter v1.0.5|
+utf8_iter v1.0.4|
+write16 v1.0.0|alloc
+zerovec v0.10.4|derive,yoke (*)
+icu_properties v1.5.1|compiled_data,default (*)
+smallvec v1.16.1|const_generics
+utf8_iter v1.0.4|
+percent-encoding v2.3.2|alloc,default,std
+chrono v0.4.45|alloc,clock,iana-time-zone,now,std,winapi,windows-link
+iana-time-zone v0.1.65|fallback
+num-traits v0.2.19|
+autocfg v1.5.1|
+pyo3-build-config v0.29.2|default,extension-module,resolve-config (*)
