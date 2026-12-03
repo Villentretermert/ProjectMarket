@@ -75,7 +75,7 @@ source tar 3.14.9 и observed build files. Source hash/лицензия/header �
 | Собственная лицензия | Готово | Apache-2.0 и полные LICENSE/NOTICE в четырёх wheel |
 | Извлечение доступных текстов | Готово | 546 различных текстов в двух архивах, проверенные хеши и ссылки |
 | Alpine | Частично | 28/32 packages с source notices, 20 origins и все checksum inputs проверены. Четыре attribution gaps открыты |
-| Встроенный код | Частично | 450 registry inputs и 6 sdists проверены; 315 SBOM entries сопоставлены; Rust compiler evidence и libffi recipe сохранены. Все 10 пропущенных crate notices восстановлены. Открыты точный link map/rebuild, вложенные компоненты и 5 отсутствующих manifests |
+| Встроенный код | Частично | 450 registry inputs и 6 sdists проверены; 315 SBOM entries сопоставлены; Rust compiler evidence и libffi recipe сохранены. Все 10 пропущенных crate notices восстановлены. 3 декабря восстановлены пять workspace manifests и получены три Linux source graphs с неизменными locks. Открыты точный producer link map/rebuild и вложенные компоненты |
 | Соответствующие исходники | Частично | Все 95 исходных пакетов Debian/PGDG и их патчи собраны и распакованы. Проверена замена psycopg-c получателем. Единый комплект собран и проверен. Открыты остальные исходные входы и рецепты полного rebuild |
 | Проверка новых образов | Частично | schema-20261109 inventory/binding проверены; source tar включён в [локальный Docker-комплект](../task-results/PM-024-docker-kit-20261110.md). Остальные source/build gaps и внешняя приёмка сохраняются |
 | Windows/Android и инструменты разработки | Отдельный охват | Уведомления фактических распространяемых бинарников этих платформ |

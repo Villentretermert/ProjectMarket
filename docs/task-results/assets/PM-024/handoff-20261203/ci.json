@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-03",
+  "head_sha": "0f4e1c9809a28f723701fca18b8f0552c10098dd",
+  "run_id": 47027729638,
+  "url": "https://github.com/Villentretermert/ProjectMarket/actions/runs/47027729638",
+  "conclusion": "success",
+  "jobs": [
+    {
+      "id": 143984701136,
+      "name": "Python / ubuntu-latest",
+      "conclusion": "success",
+      "unit_passed": 473
+    },
+    {
+      "id": 143984701083,
+      "name": "Python / windows-latest",
+      "conclusion": "success",
+      "unit_passed": 471,
+      "skipped": 2
+    },
+    {
+      "id": 143984700476,
+      "name": "PostgreSQL / identity, bots, ingestion and channels",
+      "conclusion": "success",
+      "integration_passed": 111,
+      "browser_checks": 69
+    },
+    {
+      "id": 143984701061,
+      "name": "Docker / PostgreSQL",
+      "conclusion": "success"
+    }
+  ],
+  "distinct_python_tests": 584,
+  "browser_checks": 69,
+  "full_L2": false,
+  "device_acceptance": false
+}

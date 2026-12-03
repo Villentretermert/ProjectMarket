@@ -1,0 +1,5732 @@
+[
+  {
+    "section": "Обзор",
+    "title": "MarkeTOB",
+    "body": "Полный обзор и передача\nКлиент · продукт · технологии",
+    "notes": "Срез на 3 декабря 2026. Дополнительный обзор по запросу владельца. Счётчик 19/24 относится к принятым задачам исходного плана, а не к проценту готовности.",
+    "sources": [
+      "docs/STATUS.md",
+      "docs/ROADMAP.md"
+    ],
+    "kind": "cover",
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "Срез на 3 декабря 2026. Дополнительный обзор по запросу владельца. Счётчик 19/24 относится к принятым задачам исходного плана, а не к проценту готовности."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/STATUS.md"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/ROADMAP.md"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Обзор",
+    "title": "Три уровня обзора",
+    "body": "Для клиента: сценарии и интерфейс\nДля продукта: функции и этапы\nДля CTO: архитектура и эксплуатация",
+    "notes": "Клиентская часть объясняет использование приложения. Продуктовая связывает функции с задачами аудитории и дорожной картой. Техническая раскрывает доверенные границы, сущности, транзакции, доставку событий и проверяемость поставки. Видеодемо показывает настоящую Web-версию на отдельных синтетических данных.",
+    "sources": [
+      "docs/STATUS.md"
+    ],
+    "kind": "text",
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "Клиентская часть объясняет использование приложения. Продуктовая связывает функции с задачами аудитории и дорожной картой. Техническая раскрывает доверенные границы, сущности, транзакции, доставку событий и проверяемость поставки. Видеодемо показывает настоящую Web-версию на отдельных синтетических данных."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/STATUS.md"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Обзор",
+    "title": "Текущее состояние",
+    "body": "Работает локальный Web, API и Python-боты\nDocker-поставка schema-20261109 проверена\nAndroid, облако и полный L2 отложены",
+    "notes": "Приняты PM-001–018 и PM-021. 19/24 — счётчик полноценных задач, не процент готовности. 3 декабря восстановлены source manifests, получены Linux graphs, проверены единый комплект и работающий пилот. Android/виджет, полный L2, личная и внешняя приёмка открыты.",
+    "sources": [
+      "docs/STATUS.md",
+      "docs/ROADMAP.md",
+      "docs/setup/CURRENT_DELIVERY.md"
+    ],
+    "kind": "stat",
+    "stat": "19 / 24",
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "Приняты PM-001–018 и PM-021. 19/24 — счётчик полноценных задач, не процент готовности. 3 декабря восстановлены source manifests, получены Linux graphs, проверены единый комплект и работающий пилот. Android/виджет, полный L2, личная и внешняя приёмка открыты."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/STATUS.md"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/ROADMAP.md"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/setup/CURRENT_DELIVERY.md"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Клиент",
+    "title": "01  Для клиента",
+    "body": "Один интерфейс для разных ботов\nЧто можно сделать уже сейчас",
+    "notes": "Экраны получены из реального Web-приложения. Каталог и RSS в видео используют синтетические данные. Английский интерфейс соответствует требованию владельца.",
+    "sources": [
+      "docs/requirements/LOCAL_MODE.md"
+    ],
+    "kind": "section",
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "Экраны получены из реального Web-приложения. Каталог и RSS в видео используют синтетические данные. Английский интерфейс соответствует требованию владельца."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/requirements/LOCAL_MODE.md"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Клиент",
+    "title": "Задача MarkeTOB",
+    "body": "Боты присылают разные данные\nПользователь получает понятные витрины\nСобирает личную страницу из нужных блоков\nДействия возвращаются исходному боту",
+    "notes": "MarkeTOB организует взаимодействие человека с множеством HTTP-сервисов. Канал отображает новости, товары или числовые ряды. Приложение приводит данные к заранее описанным блокам. Внешние интеграции и бизнес-логика остаются у владельца бота. Создание и управление самим ботом не являются обязательной функцией платформы.",
+    "sources": [
+      "docs/tasks/PM-001.md",
+      "docs/api/PROTOCOL.md"
+    ],
+    "kind": "text",
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "MarkeTOB организует взаимодействие человека с множеством HTTP-сервисов. Канал отображает новости, товары или числовые ряды. Приложение приводит данные к заранее описанным блокам. Внешние интеграции и бизнес-логика остаются у владельца бота. Создание и управление самим ботом не являются обязательной функцией платформы."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/tasks/PM-001.md"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/api/PROTOCOL.md"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Клиент",
+    "title": "Путь пользователя",
+    "body": "Ссылка приводит к каналу\nЛичный интерфейс сохраняется в аккаунте",
+    "notes": "Публичную опубликованную страницу можно предварительно просматривать без входа. Избранное, личные страницы и заявки привязаны к аккаунту. Для закрытого канала нужен доступ от владельца. В текущем локальном этапе вход использует username и пароль. Google остаётся будущим способом входа.",
+    "sources": [
+      "docs/api/IDENTITY.md",
+      "docs/api/FAVORITES.md"
+    ],
+    "kind": "flow",
+    "nodes": [
+      "Ссылка на канал",
+      "Favorites",
+      "My Space",
+      "Действие боту"
+    ],
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "Публичную опубликованную страницу можно предварительно просматривать без входа. Избранное, личные страницы и заявки привязаны к аккаунту. Для закрытого канала нужен доступ от владельца. В текущем локальном этапе вход использует username и пароль. Google остаётся будущим способом входа."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/api/IDENTITY.md"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/api/FAVORITES.md"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Клиент",
+    "title": "Интерфейс приложения",
+    "body": "Каналы слева\nЛичная страница в центре\nStudio для публикации",
+    "notes": "В основе интерфейса двухколоночная навигация. Вместо диалогов пользователь открывает каналы и витрины. Индикатор Live показывает состояние соединения. Интерфейс построен на семантических HTML-элементах с доступными названиями кнопок и полей.",
+    "sources": [
+      "apps/api/src/marketob_api/web/app.js"
+    ],
+    "kind": "image",
+    "image": "01-overview.png",
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "В основе интерфейса двухколоночная навигация. Вместо диалогов пользователь открывает каналы и витрины. Индикатор Live показывает состояние соединения. Интерфейс построен на семантических HTML-элементах с доступными названиями кнопок и полей."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/apps/api/src/marketob_api/web/app.js"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Клиент",
+    "title": "Каталог товаров",
+    "body": "Компактный список\nЦена и наличие\nФотографии\nRequest purchase",
+    "notes": "Пилотный каталог содержит повседневные товары. Цена приходит в минимальных денежных единицах с кодом валюты. Для отсутствующего товара действие недоступно. Фотография необязательна. Изображение бутылки в демонстрации является оригинальной синтетической иллюстрацией, а не фото реального товара.",
+    "sources": [
+      "bots/pilot/src/marketob_bots/catalog.py",
+      "docs/api/PRODUCT_IMAGES.md"
+    ],
+    "kind": "image",
+    "image": "02-catalog.png",
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "Пилотный каталог содержит повседневные товары. Цена приходит в минимальных денежных единицах с кодом валюты. Для отсутствующего товара действие недоступно. Фотография необязательна. Изображение бутылки в демонстрации является оригинальной синтетической иллюстрацией, а не фото реального товара."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/bots/pilot/src/marketob_bots/catalog.py"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/api/PRODUCT_IMAGES.md"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Клиент",
+    "title": "Новости",
+    "body": "Развёрнутые блоки\nЗаголовок и источник\nПереход к публикации",
+    "notes": "Подключён настраиваемый RSS-бот. Для рабочего примера выбран Meduza RSS: заголовок, дата и ссылка без копирования полных статей и изображений. В свежем видео используется тестовая RSS-лента для воспроизводимости и отсутствия зависимости от внешней сети.",
+    "sources": [
+      "docs/task-results/SR-meduza-20261109.md",
+      "bots/pilot/src/marketob_bots/news.py"
+    ],
+    "kind": "image",
+    "image": "03-news.png",
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "Подключён настраиваемый RSS-бот. Для рабочего примера выбран Meduza RSS: заголовок, дата и ссылка без копирования полных статей и изображений. В свежем видео используется тестовая RSS-лента для воспроизводимости и отсутствия зависимости от внешней сети."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/task-results/SR-meduza-20261109.md"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/bots/pilot/src/marketob_bots/news.py"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Клиент",
+    "title": "Графики",
+    "body": "Числовые серии\nСовместимые представления\nДоступный текст и таблица",
+    "notes": "График строится по структурированным данным. Визуализация выбирается среди совместимых с содержимым. Здесь показана активность тестовой ленты, а не реальные продажи. Приложение может получать другие числовые ряды от внешних ботов в пределах общего контракта.",
+    "sources": [
+      "apps/api/src/marketob_api/web/render.js",
+      "packages/contracts/src/contracts/schemas.json"
+    ],
+    "kind": "image",
+    "image": "04-chart.png",
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "График строится по структурированным данным. Визуализация выбирается среди совместимых с содержимым. Здесь показана активность тестовой ленты, а не реальные продажи. Приложение может получать другие числовые ряды от внешних ботов в пределах общего контракта."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/apps/api/src/marketob_api/web/render.js"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/packages/contracts/src/contracts/schemas.json"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Клиент",
+    "title": "Избранные каналы",
+    "body": "Ручной порядок и поиск\nОтметка новых данных\nСинхронизация между сессиями\nУдаление из Favorites сохраняет канал",
+    "notes": "Favorites является персональной коллекцией до 100 каналов. Сервер хранит позиции и просмотренные версии оформления и данных. Порядок защищён revision при одновременном редактировании. Отзыв доступа убирает частное содержимое и название источника. Удаление из коллекции не удаляет страницу издателя.",
+    "sources": [
+      "docs/api/FAVORITES.md",
+      "apps/api/src/marketob_api/favorites.py"
+    ],
+    "kind": "text",
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "Favorites является персональной коллекцией до 100 каналов. Сервер хранит позиции и просмотренные версии оформления и данных. Порядок защищён revision при одновременном редактировании. Отзыв доступа убирает частное содержимое и название источника. Удаление из коллекции не удаляет страницу издателя."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/api/FAVORITES.md"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/apps/api/src/marketob_api/favorites.py"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Клиент",
+    "title": "Визуальный каталог блоков",
+    "body": "Предпросмотр источника\nПоиск и фильтр по типу\nДобавление в My Space",
+    "notes": "Каталог позволяет выбирать блоки без технических ID. Он показывает только разрешённые источники и не позволяет выполнять покупки внутри миниатюры. Недоступный источник сопровождается объяснением и Check again. После восстановления соединения права проверяются повторно.",
+    "sources": [
+      "docs/task-results/SR-block-catalog-20261108.md",
+      "apps/api/src/marketob_api/web/space.js"
+    ],
+    "kind": "image",
+    "image": "06-block-catalog-video.png",
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "Каталог позволяет выбирать блоки без технических ID. Он показывает только разрешённые источники и не позволяет выполнять покупки внутри миниатюры. Недоступный источник сопровождается объяснением и Check again. После восстановления соединения права проверяются повторно."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/task-results/SR-block-catalog-20261108.md"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/apps/api/src/marketob_api/web/space.js"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Клиент",
+    "title": "Редактор My Space",
+    "body": "Блоки разных каналов\nПорядок и оформление\nВыбор визуализации\nАвтосохранение и Undo",
+    "notes": "Личная страница хранит ссылки на источники. Перестановка и смена вида не копируют данные бота. Autosave использует версию страницы. Undo сохраняет новое состояние на сервере. При конфликте с другой сессией пользователь может загрузить сохранённый вариант, не теряя правки молча.",
+    "sources": [
+      "docs/api/PERSONAL_PAGES.md",
+      "apps/api/src/marketob_api/personal_pages.py"
+    ],
+    "kind": "image",
+    "image": "07-space-editor.png",
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "Личная страница хранит ссылки на источники. Перестановка и смена вида не копируют данные бота. Autosave использует версию страницы. Undo сохраняет новое состояние на сервере. При конфликте с другой сессией пользователь может загрузить сохранённый вариант, не теряя правки молча."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/api/PERSONAL_PAGES.md"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/apps/api/src/marketob_api/personal_pages.py"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Клиент",
+    "title": "Личная витрина",
+    "body": "Товар и новость рядом\nЖивые данные источников\nОтдельный режим Preview",
+    "notes": "My Space объединяет представления разных B2B-каналов. Каждый блок сохраняет channel_id и resource_id. Пользователь выбирает другой допустимый вид. Backend каждый раз проверяет права, поэтому владение личным layout само по себе не открывает закрытые данные.",
+    "sources": [
+      "docs/api/PERSONAL_PAGES.md"
+    ],
+    "kind": "image",
+    "image": "08-space-preview.png",
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "My Space объединяет представления разных B2B-каналов. Каждый блок сохраняет channel_id и resource_id. Пользователь выбирает другой допустимый вид. Backend каждый раз проверяет права, поэтому владение личным layout само по себе не открывает закрытые данные."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/api/PERSONAL_PAGES.md"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Клиент",
+    "title": "Подтверждение заявки",
+    "body": "Одна единица товара\nПодтверждение перед отправкой\nБез списания денег",
+    "notes": "Request purchase отправляет заявку. Пользователь видит товар и пояснение об отсутствии оплаты. Сервер проверяет актуальность источника, наличие и разрешённое действие. Цена, bot_id и user_id не принимаются как доверенные поля от браузера.",
+    "sources": [
+      "docs/api/ACTIONS.md"
+    ],
+    "kind": "image",
+    "image": "09-purchase-confirmation.png",
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "Request purchase отправляет заявку. Пользователь видит товар и пояснение об отсутствии оплаты. Сервер проверяет актуальность источника, наличие и разрешённое действие. Цена, bot_id и user_id не принимаются как доверенные поля от браузера."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/api/ACTIONS.md"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Клиент",
+    "title": "Ответ бота",
+    "body": "Confirmed или Failed\nCheck status проверяет ту же заявку\nНеизвестный итог показан явно",
+    "notes": "Python-бот подтверждает Hand soap и Rice, отклоняет Paper towels. Повторная проверка статуса не создаёт новую операцию. Awaiting confirmation означает неизвестный окончательный результат. Пилот не содержит корзину, платёжную обработку и доставку.",
+    "sources": [
+      "bots/pilot/src/marketob_bots/catalog.py",
+      "docs/api/ACTIONS.md"
+    ],
+    "kind": "image",
+    "image": "10-confirmed.png",
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "Python-бот подтверждает Hand soap и Rice, отклоняет Paper towels. Повторная проверка статуса не создаёт новую операцию. Awaiting confirmation означает неизвестный окончательный результат. Пилот не содержит корзину, платёжную обработку и доставку."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/bots/pilot/src/marketob_bots/catalog.py"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/api/ACTIONS.md"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Клиент",
+    "title": "Обмен личной страницей",
+    "body": "Ссылка или код\nНезависимая копия оформления\nСрок действия и отзыв ссылки",
+    "notes": "Текущий механизм хранит неизменяемый снимок layout на сервере, а код указывает на него. Это не автономный зашифрованный пакет всех данных. Получателю нужны аккаунт и доступ к тому же серверу. Импорт создаёт собственную страницу, а права на каждый источник проверяются отдельно.",
+    "sources": [
+      "docs/api/SHARING.md",
+      "apps/api/src/marketob_api/sharing.py"
+    ],
+    "kind": "image",
+    "image": "11-share.png",
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "Текущий механизм хранит неизменяемый снимок layout на сервере, а код указывает на него. Это не автономный зашифрованный пакет всех данных. Получателю нужны аккаунт и доступ к тому же серверу. Импорт создаёт собственную страницу, а права на каждый источник проверяются отдельно."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/api/SHARING.md"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/apps/api/src/marketob_api/sharing.py"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Клиент",
+    "title": "События и обновления",
+    "body": "Выбор событий по каналу\nОтветы на мои заявки\nОбновления каталога и новостей",
+    "notes": "Открытое онлайн-приложение получает foreground updates примерно каждые 2 секунды. Events показывает выбранные уведомления внутри интерфейса. Повторная доставка не должна повторять toast. Фоновый push на телефон и FCM ещё не подключены и не подтверждены устройством.",
+    "sources": [
+      "docs/api/LIVE_UPDATES.md",
+      "apps/api/src/marketob_api/web/live.js"
+    ],
+    "kind": "image",
+    "image": "12-events.png",
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "Открытое онлайн-приложение получает foreground updates примерно каждые 2 секунды. Events показывает выбранные уведомления внутри интерфейса. Повторная доставка не должна повторять toast. Фоновый push на телефон и FCM ещё не подключены и не подтверждены устройством."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/api/LIVE_UPDATES.md"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/apps/api/src/marketob_api/web/live.js"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Клиент",
+    "title": "Личные данные",
+    "body": "JSON-экспорт\nУдаление с паролем и DELETE\nПередача workspace до удаления",
+    "notes": "Экспорт включает профиль, Favorites, My Space, собственные заявки и Events. Исключены bot keys, пароли, чужие данные и содержимое источников. Владелец сначала передаёт workspace активному Admin. Внешние копии, данные независимого бота и резервные копии оператора не исчезают по нажатию Delete.",
+    "sources": [
+      "docs/api/PRIVACY.md",
+      "apps/api/src/marketob_api/web/privacy.js"
+    ],
+    "kind": "image",
+    "image": "13-privacy.png",
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "Экспорт включает профиль, Favorites, My Space, собственные заявки и Events. Исключены bot keys, пароли, чужие данные и содержимое источников. Владелец сначала передаёт workspace активному Admin. Внешние копии, данные независимого бота и резервные копии оператора не исчезают по нажатию Delete."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/api/PRIVACY.md"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/apps/api/src/marketob_api/web/privacy.js"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Клиент",
+    "title": "Web на узком экране",
+    "body": "Адаптивная вёрстка\nНастоящие кнопки и подписи\nМобильный браузер",
+    "notes": "Автоматические сценарии проверяют ширину 360 px без горизонтального переполнения. Экран записан в viewport 390×844. Это адаптивный Web, а не установленный Android APK. Домашний виджет, ограничения фоновой работы и native cold start требуют отдельных проверок.",
+    "sources": [
+      "apps/client/acceptance.mjs",
+      "docs/adr/0001-client-stack.md"
+    ],
+    "kind": "image",
+    "image": "14-mobile-web.png",
+    "portrait": true,
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "Автоматические сценарии проверяют ширину 360 px без горизонтального переполнения. Экран записан в viewport 390×844. Это адаптивный Web, а не установленный Android APK. Домашний виджет, ограничения фоновой работы и native cold start требуют отдельных проверок."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/apps/client/acceptance.mjs"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/adr/0001-client-stack.md"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Клиент",
+    "title": "B2B Studio",
+    "body": "Рабочее пространство\nРеестр ботов\nКаналы и публикации",
+    "notes": "Один аккаунт может читать чужие витрины и владеть бизнес-пространством. В Studio B2B подключает собственный HTTP-сервис и публикует страницу. Создание и управление внутренней логикой самого бота остаются за пределами обязательного объёма MarkeTOB.",
+    "sources": [
+      "apps/api/src/marketob_api/web/studio.js",
+      "docs/api/TEAMS.md"
+    ],
+    "kind": "image",
+    "image": "15-studio.png",
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "Один аккаунт может читать чужие витрины и владеть бизнес-пространством. В Studio B2B подключает собственный HTTP-сервис и публикует страницу. Создание и управление внутренней логикой самого бота остаются за пределами обязательного объёма MarkeTOB."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/apps/api/src/marketob_api/web/studio.js"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/api/TEAMS.md"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Клиент",
+    "title": "Редактор B2B-страницы",
+    "body": "Аудитория, блоки и действия\nЧерновик и публикация\nИстория и откат оформления",
+    "notes": "Данные и оформление имеют разные версии. Новые данные бота после публикации появляются сразу. Изменения оформления публикуются отдельно. Откат создаёт новую версию на основе истории. Selected users остаётся режимом по умолчанию.",
+    "sources": [
+      "docs/api/CHANNELS.md",
+      "apps/api/src/marketob_api/web/studio-editor.js"
+    ],
+    "kind": "image",
+    "image": "16-studio-editor.png",
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "Данные и оформление имеют разные версии. Новые данные бота после публикации появляются сразу. Изменения оформления публикуются отдельно. Откат создаёт новую версию на основе истории. Selected users остаётся режимом по умолчанию."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/api/CHANNELS.md"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/apps/api/src/marketob_api/web/studio-editor.js"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Клиент",
+    "title": "Команда и права",
+    "body": "Owner: управление командой\nAdmin: боты, ключи и доступ\nEditor: оформление и публикация",
+    "notes": "У workspace один владелец. Участников добавляют по точному username зарегистрированного пользователя. Editor публикует и откатывает страницы, но не выпускает ключи и не расширяет аудиторию. Независимый read grant отделён от членства в команде.",
+    "sources": [
+      "docs/api/TEAMS.md",
+      "docs/adr/0009-workspace-roles.md"
+    ],
+    "kind": "image",
+    "image": "17-team.png",
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "У workspace один владелец. Участников добавляют по точному username зарегистрированного пользователя. Editor публикует и откатывает страницы, но не выпускает ключи и не расширяет аудиторию. Независимый read grant отделён от членства в команде."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/api/TEAMS.md"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/adr/0009-workspace-roles.md"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Клиент",
+    "title": "Границы текущего пилота",
+    "body": "Локальный username и пароль\nЗаявки без оплаты и корзины\nОбновления в открытом Web\nОбмен в пределах одного сервера",
+    "notes": "Уже можно лично проверить My Space с товарами и новостями. До внешнего пилота нужны приёмка, эксплуатационные решения и закрытие оставшихся задач. Android/виджет, Google, облако, фоновые push, iOS и Windows не должны звучать как готовые функции.",
+    "sources": [
+      "docs/STATUS.md",
+      "docs/requirements/LOCAL_MODE.md"
+    ],
+    "kind": "text",
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "Уже можно лично проверить My Space с товарами и новостями. До внешнего пилота нужны приёмка, эксплуатационные решения и закрытие оставшихся задач. Android/виджет, Google, облако, фоновые push, iOS и Windows не должны звучать как готовые функции."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/STATUS.md"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/requirements/LOCAL_MODE.md"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Продукт",
+    "title": "02  Для продуктовой команды",
+    "body": "Возможности, последовательность\nи условия следующего этапа",
+    "notes": "Функции связаны с принятыми решениями и критериями готовности. Числа нагрузки являются целями. Технические проверки не подменяют наблюдение за первыми B2C-пользователями.",
+    "sources": [
+      "docs/DECISIONS.md",
+      "docs/ROADMAP.md"
+    ],
+    "kind": "section",
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "Функции связаны с принятыми решениями и критериями готовности. Числа нагрузки являются целями. Технические проверки не подменяют наблюдение за первыми B2C-пользователями."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/DECISIONS.md"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/ROADMAP.md"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Продукт",
+    "title": "Аудитории и ответственность",
+    "body": "",
+    "notes": "B2C и B2B не являются взаимоисключающими видами аккаунта. Роль задаётся членством в конкретном workspace. Внешний сервис может работать на любом языке при соблюдении Bot API. Платформа отвечает за доступ, хранение и отображение принятых данных. Внешние бизнес-эффекты выполняет бот.",
+    "sources": [
+      "docs/api/TEAMS.md",
+      "docs/api/PROTOCOL.md"
+    ],
+    "kind": "table",
+    "rows": [
+      [
+        "Участник",
+        "Цель",
+        "Ответственность"
+      ],
+      [
+        "B2C",
+        "Личный интерфейс",
+        "Favorites, My Space, заявки"
+      ],
+      [
+        "B2B Owner",
+        "Публикация сервиса",
+        "Команда и workspace"
+      ],
+      [
+        "Admin / Editor",
+        "Поддержка витрины",
+        "Операции / оформление"
+      ],
+      [
+        "Разработчик бота",
+        "Данные и действия",
+        "HTTP, retry, внешние эффекты"
+      ]
+    ],
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "B2C и B2B не являются взаимоисключающими видами аккаунта. Роль задаётся членством в конкретном workspace. Внешний сервис может работать на любом языке при соблюдении Bot API. Платформа отвечает за доступ, хранение и отображение принятых данных. Внешние бизнес-эффекты выполняет бот."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/api/TEAMS.md"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/api/PROTOCOL.md"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Продукт",
+    "title": "Модель продукта",
+    "body": "Канал: опубликованная витрина источника\nБлок: данные и допустимое представление\nMy Space: личная композиция ссылок\nДействие: запрос исходному боту",
+    "notes": "Бот передаёт news/product/chart, а UI использует общий безопасный runtime. Layout не является исполняемым кодом. Разделение источника и представления позволяет менять вид без смены владельца данных. Произвольные формы, корзина и платежи не входят в обязательный текущий интерфейс.",
+    "sources": [
+      "docs/api/PROTOCOL.md",
+      "packages/contracts/src/contracts/schemas.json"
+    ],
+    "kind": "text",
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "Бот передаёт news/product/chart, а UI использует общий безопасный runtime. Layout не является исполняемым кодом. Разделение источника и представления позволяет менять вид без смены владельца данных. Произвольные формы, корзина и платежи не входят в обязательный текущий интерфейс."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/api/PROTOCOL.md"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/packages/contracts/src/contracts/schemas.json"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Продукт",
+    "title": "Жизненный цикл страницы",
+    "body": "Данные обновляются независимо\nОформление публикуется отдельно",
+    "notes": "B2B получает данные бота, собирает черновик и публикует сохранённую версию. Читатель видит опубликованное оформление. Черновик не должен утекать через snapshot. source_revision и data_revision отделены от template_version. Откат касается оформления, не внешних операций бота.",
+    "sources": [
+      "docs/api/CHANNELS.md"
+    ],
+    "kind": "flow",
+    "nodes": [
+      "Данные бота",
+      "Сохранённый draft",
+      "Publish",
+      "Snapshot читателя"
+    ],
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "B2B получает данные бота, собирает черновик и публикует сохранённую версию. Читатель видит опубликованное оформление. Черновик не должен утекать через snapshot. source_revision и data_revision отделены от template_version. Откат касается оформления, не внешних операций бота."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/api/CHANNELS.md"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Продукт",
+    "title": "Публичность, доступ и обмен",
+    "body": "",
+    "notes": "Доступ на чтение не равен управлению каналом. Публичность применяется к опубликованной странице. Код шаблона не даёт права на закрытый источник. При импорте layout сохраняется даже при недоступных источниках. Частные данные заменяются безопасным placeholder.",
+    "sources": [
+      "docs/api/CHANNELS.md",
+      "docs/api/SHARING.md"
+    ],
+    "kind": "table",
+    "rows": [
+      [
+        "Операция",
+        "Public",
+        "Selected users"
+      ],
+      [
+        "Просмотр канала",
+        "Опубликованная страница",
+        "Требуется текущий grant"
+      ],
+      [
+        "Favorites",
+        "Нужен аккаунт",
+        "Аккаунт и доступ"
+      ],
+      [
+        "Заявка",
+        "Аккаунт, актуальные права",
+        "Аккаунт, актуальные права"
+      ],
+      [
+        "Импорт layout",
+        "Независимая копия",
+        "Права на данные отдельно"
+      ]
+    ],
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "Доступ на чтение не равен управлению каналом. Публичность применяется к опубликованной странице. Код шаблона не даёт права на закрытый источник. При импорте layout сохраняется даже при недоступных источниках. Частные данные заменяются безопасным placeholder."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/api/CHANNELS.md"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/api/SHARING.md"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Продукт",
+    "title": "Поведение при сбоях",
+    "body": "Offline скрывает частное содержимое\nCheck again проверяет источник заново\nКонфликт версии сохраняет локальную правку\nНеопределённая заявка требует сверки",
+    "notes": "Recovery является частью сценария. Браузер закрывает частные диалоги при отзыве, очищает данные и получает разрешённый snapshot после восстановления. Потеря ответа POST требует того же idempotency key или чтения статуса. Бесконечный spinner не считается корректным завершением операции.",
+    "sources": [
+      "apps/client/live-acceptance.mjs",
+      "apps/client/privacy-acceptance.mjs",
+      "apps/api/src/marketob_api/web/live.js"
+    ],
+    "kind": "text",
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "Recovery является частью сценария. Браузер закрывает частные диалоги при отзыве, очищает данные и получает разрешённый snapshot после восстановления. Потеря ответа POST требует того же idempotency key или чтения статуса. Бесконечный spinner не считается корректным завершением операции."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/apps/client/live-acceptance.mjs"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/apps/client/privacy-acceptance.mjs"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/apps/api/src/marketob_api/web/live.js"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Продукт",
+    "title": "Масштаб и критерии успеха",
+    "body": "100 ботов как целевой масштаб\n10 000 MAU как продуктовый ориентир\n100 активных клиентов в профиле L2\nПолный L2 ещё не принят",
+    "notes": "MAU не равно одновременным подключениям. L2 предполагает 30 минут нагрузки в зафиксированном окружении, затем burst. Цели live p95≤3с и read/ingest p95≤500мс относятся к измеряемому тесту, не к гарантии поставки. Активация, возвраты и успешность первого My Space являются предложенными метриками будущего пилота, пока без измерений.",
+    "sources": [
+      "docs/requirements/PILOT_TARGETS.md",
+      "docs/task-results/PM-022.md"
+    ],
+    "kind": "stat",
+    "stat": "1 000 / мин",
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "MAU не равно одновременным подключениям. L2 предполагает 30 минут нагрузки в зафиксированном окружении, затем burst. Цели live p95≤3с и read/ingest p95≤500мс относятся к измеряемому тесту, не к гарантии поставки. Активация, возвраты и успешность первого My Space являются предложенными метриками будущего пилота, пока без измерений."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/requirements/PILOT_TARGETS.md"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/task-results/PM-022.md"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Продукт",
+    "title": "Этапы 1–2: фундамент",
+    "body": "",
+    "notes": "Первые восемь задач зафиксировали продукт, проверили стек, подготовили UX и машинный контракт. Затем появились локальная идентификация, независимые bot credentials и долговечный приём сообщений. G01/G02 содержат презентации и ответы, изменившие последующий план.",
+    "sources": [
+      "docs/ROADMAP.md",
+      "docs/reviews/G01.md",
+      "docs/reviews/G02.md"
+    ],
+    "kind": "table",
+    "rows": [
+      [
+        "Задачи",
+        "Результат",
+        "Статус"
+      ],
+      [
+        "PM-001–004",
+        "Требования, стек, UX, Bot API",
+        "Приняты"
+      ],
+      [
+        "PM-005",
+        "Репозиторий, окружение и CI",
+        "Принята"
+      ],
+      [
+        "PM-006",
+        "Локальный вход и права",
+        "Принята"
+      ],
+      [
+        "PM-007",
+        "Боты и индивидуальные ключи",
+        "Принята"
+      ],
+      [
+        "PM-008",
+        "Данные, история и дедупликация",
+        "Принята"
+      ]
+    ],
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "Первые восемь задач зафиксировали продукт, проверили стек, подготовили UX и машинный контракт. Затем появились локальная идентификация, независимые bot credentials и долговечный приём сообщений. G01/G02 содержат презентации и ответы, изменившие последующий план."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/ROADMAP.md"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/reviews/G01.md"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/reviews/G02.md"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Продукт",
+    "title": "Этапы 3–4: рабочий продукт",
+    "body": "",
+    "notes": "Backend-цикл проверили до полноценного Web UI. Отдельно подтвердили публикацию, закрытый доступ, GET событий, ACK, результаты и восстановление после рестарта. Затем Web связали с API и добавили Studio, роли, избранное и личные страницы.",
+    "sources": [
+      "docs/ROADMAP.md",
+      "docs/reviews/G03.md",
+      "docs/reviews/G04.md"
+    ],
+    "kind": "table",
+    "rows": [
+      [
+        "Задачи",
+        "Результат",
+        "Статус"
+      ],
+      [
+        "PM-009–010",
+        "Каналы, заявки и статусы",
+        "Приняты"
+      ],
+      [
+        "PM-011–012",
+        "SDK, два бота, backend-цикл",
+        "Приняты"
+      ],
+      [
+        "PM-013–014",
+        "Web и Studio с ролями",
+        "Приняты"
+      ],
+      [
+        "PM-015",
+        "Favorites и синхронизация",
+        "Принята"
+      ],
+      [
+        "PM-016",
+        "My Space, autosave и Undo",
+        "Принята"
+      ]
+    ],
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "Backend-цикл проверили до полноценного Web UI. Отдельно подтвердили публикацию, закрытый доступ, GET событий, ACK, результаты и восстановление после рестарта. Затем Web связали с API и добавили Studio, роли, избранное и личные страницы."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/ROADMAP.md"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/reviews/G03.md"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/reviews/G04.md"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Продукт",
+    "title": "Этапы 5–6: поставка и приёмка",
+    "body": "",
+    "notes": "После G04 приняты PM-017, PM-018 и PM-021. Android отложен владельцем. PM-022 ожидает полный нагрузочный тест. PM-023/024 продвигаются независимыми частями, сохраняя общие критерии. После следующей полноценной принятой задачи требуется G05 и отдельные вопросы.",
+    "sources": [
+      "docs/ROADMAP.md",
+      "docs/WORKING_AGREEMENT.md"
+    ],
+    "kind": "table",
+    "rows": [
+      [
+        "Задачи",
+        "Результат / остаток",
+        "Статус"
+      ],
+      [
+        "PM-017–018",
+        "Обмен и foreground updates",
+        "Приняты"
+      ],
+      [
+        "PM-019–020",
+        "APK/AAB и настоящий виджет",
+        "Отложены"
+      ],
+      [
+        "PM-021",
+        "Docker и backup/restore",
+        "Принята"
+      ],
+      [
+        "PM-022",
+        "Полный L2 на свободном ПК",
+        "Открыта"
+      ],
+      [
+        "PM-023–024",
+        "Релизные проверки и передача",
+        "Частично"
+      ]
+    ],
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "После G04 приняты PM-017, PM-018 и PM-021. Android отложен владельцем. PM-022 ожидает полный нагрузочный тест. PM-023/024 продвигаются независимыми частями, сохраняя общие критерии. После следующей полноценной принятой задачи требуется G05 и отдельные вопросы."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/ROADMAP.md"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/WORKING_AGREEMENT.md"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Продукт",
+    "title": "Доработки после первого обзора",
+    "body": "Визуальный каталог блоков и Check again\nФотографии товаров и Meduza RSS\nЭкспорт, передача владения и удаление\nDocker-комплект и исходные материалы",
+    "notes": "После обзора 25 октября реализованы S03/S04, S05 и S06. Работа над зависимостями включила обновления runtime, проверку реальных образов и исправление конкурентного построения схем. Собственный код получил Apache-2.0. Notices и исходники связаны с конкретными images. Не все source/build gaps закрыты.",
+    "sources": [
+      "docs/DECISIONS.md",
+      "docs/STATUS.md",
+      "docs/licensing/DISTRIBUTION.md"
+    ],
+    "kind": "text",
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "После обзора 25 октября реализованы S03/S04, S05 и S06. Работа над зависимостями включила обновления runtime, проверку реальных образов и исправление конкурентного построения схем. Собственный код получил Apache-2.0. Notices и исходники связаны с конкретными images. Не все source/build gaps закрыты."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/DECISIONS.md"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/STATUS.md"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/licensing/DISTRIBUTION.md"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Продукт",
+    "title": "Условия внешнего пилота",
+    "body": "Личный сценарий с владельцем\nНаблюдение за несколькими B2C-пользователями\nВозобновление полного L2\nЗакрытие релизных ограничений",
+    "notes": "Предлагается сначала личный My Space с товарами, новостями и ответом бота, затем знакомые B2C-пользователи. После этого решается вопрос о помощнике Studio. Android и облако возвращаются отдельным решением владельца. Публичное распространение требует проверки фактического набора артефактов.",
+    "sources": [
+      "docs/reviews/STATUS-2026-10-25/answers.md",
+      "docs/tasks/PM-022.md",
+      "docs/tasks/PM-023.md",
+      "docs/tasks/PM-024.md"
+    ],
+    "kind": "text",
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "Предлагается сначала личный My Space с товарами, новостями и ответом бота, затем знакомые B2C-пользователи. После этого решается вопрос о помощнике Studio. Android и облако возвращаются отдельным решением владельца. Публичное распространение требует проверки фактического набора артефактов."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/reviews/STATUS-2026-10-25/answers.md"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/tasks/PM-022.md"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/tasks/PM-023.md"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/tasks/PM-024.md"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Технологии",
+    "title": "03  Для технического директора",
+    "body": "Компоненты, сущности, потоки\nи проверяемая эксплуатация",
+    "notes": "Описывается фактический modular backend, Web runtime и локальная Docker-поставка. Исторические ADR могут содержать первоначальные planned-состояния. Для текущих утверждений использованы реализация и позднейшие отчёты.",
+    "sources": [
+      "docs/setup/CURRENT_DELIVERY.md"
+    ],
+    "kind": "section",
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "Описывается фактический modular backend, Web runtime и локальная Docker-поставка. Исторические ADR могут содержать первоначальные planned-состояния. Для текущих утверждений использованы реализация и позднейшие отчёты."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/setup/CURRENT_DELIVERY.md"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Технологии",
+    "title": "Контекст системы",
+    "body": "HTTP-сервисы используют общий шлюз\nБоты не получают доступ к БД платформы",
+    "notes": "Пользователь работает с серверной сессией, бот с Bearer key и scopes. Внешние сервисы лежат за границей платформы: MarkeTOB не обещает транзакционность чужого заказа или платежа. Будущие приложения могут использовать тот же контракт после реализации и проверки клиента. Стрелки обозначают инициатора запроса. Бот отправляет данные POST и сам забирает события через GET. Backend не вызывает внешний бот по произвольному callback URL.",
+    "sources": [
+      "docs/api/PROTOCOL.md",
+      "docs/adr/0002-local-backend.md"
+    ],
+    "kind": "diagram",
+    "diagram": "context",
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "Пользователь работает с серверной сессией, бот с Bearer key и scopes. Внешние сервисы лежат за границей платформы: MarkeTOB не обещает транзакционность чужого заказа или платежа. Будущие приложения могут использовать тот же контракт после реализации и проверки клиента. Стрелки обозначают инициатора запроса. Бот отправляет данные POST и сам забирает события через GET. Backend не вызывает внешний бот по произвольному callback URL."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/api/PROTOCOL.md"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/adr/0002-local-backend.md"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Технологии",
+    "title": "Компоненты локальной поставки",
+    "body": "Caddy завершает HTTPS\nAPI и maintenance используют общий Python-код\nPostgreSQL хранит авторитетное состояние",
+    "notes": "API, maintenance, proxy и db работают отдельными сервисами Docker Compose. Мигратор управляет схемой. Боты запускаются отдельно и общаются по HTTP. Порты по умолчанию слушают loopback. Для облака требуются отдельные domain/TLS и эксплуатационные решения. Maintenance обслуживает retention/outbox. Backup и restore запускаются оператором отдельными командами.",
+    "sources": [
+      "compose.yaml",
+      "deploy/compose.local.yaml",
+      "docs/adr/0014-local-delivery.md"
+    ],
+    "kind": "diagram",
+    "diagram": "containers",
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "API, maintenance, proxy и db работают отдельными сервисами Docker Compose. Мигратор управляет схемой. Боты запускаются отдельно и общаются по HTTP. Порты по умолчанию слушают loopback. Для облака требуются отдельные domain/TLS и эксплуатационные решения. Maintenance обслуживает retention/outbox. Backup и restore запускаются оператором отдельными командами."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/compose.yaml"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/deploy/compose.local.yaml"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/adr/0014-local-delivery.md"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Технологии",
+    "title": "Стек и карта кода",
+    "body": "",
+    "notes": "Python используется для backend, схем, SDK, ботов и большинства инструментов. HTML/JS выбран после сравнения с Flet ради доступности, компактности и независимого runtime. Это зафиксированное исключение из Python-first. Native Android мост подготовлен в spike, но устройством не принят.",
+    "sources": [
+      "apps/api/pyproject.toml",
+      "docs/adr/0001-client-stack.md"
+    ],
+    "kind": "table",
+    "rows": [
+      [
+        "Каталог / модуль",
+        "Назначение"
+      ],
+      [
+        "apps/api/src/marketob_api",
+        "FastAPI, права, транзакции, worker"
+      ],
+      [
+        "marketob_api/web",
+        "HTML/CSS/JS UI runtime"
+      ],
+      [
+        "packages/contracts",
+        "JSON Schema, OpenAPI, примеры"
+      ],
+      [
+        "packages/sdk и bots/pilot",
+        "Python SDK и два бота"
+      ],
+      [
+        "scripts и apps/client",
+        "Поставка, smoke, Playwright"
+      ]
+    ],
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "Python используется для backend, схем, SDK, ботов и большинства инструментов. HTML/JS выбран после сравнения с Flet ради доступности, компактности и независимого runtime. Это зафиксированное исключение из Python-first. Native Android мост подготовлен в spike, но устройством не принят."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/apps/api/pyproject.toml"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/adr/0001-client-stack.md"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Технологии",
+    "title": "Сущности: люди и доступ",
+    "body": "",
+    "notes": "organizations соответствует workspace в UI. User может иметь memberships и независимые read grants. Owner уникален в workspace. sessions хранит verifier токена. Отзыв membership не удаляет отдельный grant автоматически. Сервер проверяет авторизацию при каждом обращении.",
+    "sources": [
+      "apps/api/src/marketob_api/migrations/001_identity.sql",
+      "apps/api/src/marketob_api/migrations/006_teams.sql",
+      "docs/api/TEAMS.md"
+    ],
+    "kind": "table",
+    "rows": [
+      [
+        "Таблица",
+        "Ключевые поля",
+        "Смысл"
+      ],
+      [
+        "users",
+        "user_id, username, deleted_at",
+        "Аккаунт"
+      ],
+      [
+        "sessions",
+        "token_hash, expires_at, origin",
+        "Сессия"
+      ],
+      [
+        "organizations",
+        "org_id, owner_user_id",
+        "Workspace"
+      ],
+      [
+        "memberships",
+        "org_id, user_id, role",
+        "Роль в команде"
+      ],
+      [
+        "grants",
+        "channel_id, user_id",
+        "Доступ на чтение"
+      ]
+    ],
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "organizations соответствует workspace в UI. User может иметь memberships и независимые read grants. Owner уникален в workspace. sessions хранит verifier токена. Отзыв membership не удаляет отдельный grant автоматически. Сервер проверяет авторизацию при каждом обращении."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/apps/api/src/marketob_api/migrations/001_identity.sql"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/apps/api/src/marketob_api/migrations/006_teams.sql"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/api/TEAMS.md"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Технологии",
+    "title": "Сущности: боты и ключи",
+    "body": "",
+    "notes": "Bootstrap credential действует 15 минут и расходуется один раз. Рабочий ключ действует 90 дней, scopes ограничивают операции. Raw key возвращается только при выпуске. В БД сохраняются SHA-256 verifier и публичный prefix. Проверка bot/organization state блокирует использование после отзыва.",
+    "sources": [
+      "apps/api/src/marketob_api/migrations/002_bots.sql",
+      "docs/api/BOT_REGISTRATION.md"
+    ],
+    "kind": "table",
+    "rows": [
+      [
+        "Таблица",
+        "Ключевые поля",
+        "Смысл"
+      ],
+      [
+        "bots",
+        "bot_id, org_id, state, last_seen",
+        "Реестр сервисов"
+      ],
+      [
+        "bot_registrations",
+        "token_hash, expires_at",
+        "Bootstrap"
+      ],
+      [
+        "bot_keys",
+        "key_id, token_hash, scopes",
+        "Рабочий ключ"
+      ],
+      [
+        "channel_access",
+        "channel_id, bot_id, org_id",
+        "Владелец и источник"
+      ]
+    ],
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "Bootstrap credential действует 15 минут и расходуется один раз. Рабочий ключ действует 90 дней, scopes ограничивают операции. Raw key возвращается только при выпуске. В БД сохраняются SHA-256 verifier и публичный prefix. Проверка bot/organization state блокирует использование после отзыва."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/apps/api/src/marketob_api/migrations/002_bots.sql"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/api/BOT_REGISTRATION.md"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Технологии",
+    "title": "Сущности: каналы и данные",
+    "body": "",
+    "notes": "channel_access задаёт права, channel_content хранит draft и data revision. channel_versions содержит неизменяемые definitions. source_records хранит актуальное содержимое либо tombstone. message_receipts защищает повторный message_id. ingest_history хранит принятые payload отдельно от текущего snapshot.",
+    "sources": [
+      "apps/api/src/marketob_api/migrations/003_ingestion.sql",
+      "apps/api/src/marketob_api/migrations/004_channels.sql"
+    ],
+    "kind": "table",
+    "rows": [
+      [
+        "Таблица",
+        "Ключ / версия",
+        "Назначение"
+      ],
+      [
+        "channel_content",
+        "channel_id, data_revision",
+        "Draft и metadata"
+      ],
+      [
+        "channel_versions",
+        "channel_id, template_version",
+        "История оформления"
+      ],
+      [
+        "source_records",
+        "channel_id, resource_id",
+        "Актуальные данные"
+      ],
+      [
+        "message_receipts",
+        "bot_id, message_id",
+        "Receipt и body hash"
+      ],
+      [
+        "ingest_history",
+        "receipt_id, received_at",
+        "История приёма"
+      ]
+    ],
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "channel_access задаёт права, channel_content хранит draft и data revision. channel_versions содержит неизменяемые definitions. source_records хранит актуальное содержимое либо tombstone. message_receipts защищает повторный message_id. ingest_history хранит принятые payload отдельно от текущего snapshot."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/apps/api/src/marketob_api/migrations/003_ingestion.sql"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/apps/api/src/marketob_api/migrations/004_channels.sql"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Технологии",
+    "title": "Сущности: заявки и результаты",
+    "body": "",
+    "notes": "action_requests связывает пользователя, товар, действие, бот, событие и idempotency key. quantity ограничена единицей. actor_ref является bot-scoped псевдонимом пользователя. action_results хранит result_id и body hash. external_reference помогает сверке и не выдаётся в пользовательском статусе.",
+    "sources": [
+      "apps/api/src/marketob_api/migrations/005_actions.sql",
+      "docs/api/ACTIONS.md"
+    ],
+    "kind": "table",
+    "rows": [
+      [
+        "Сущность / поле",
+        "Назначение"
+      ],
+      [
+        "action_requests",
+        "Долговечная заявка и state"
+      ],
+      [
+        "event_id",
+        "Стабильное событие для GET бота"
+      ],
+      [
+        "idempotency_key + body_hash",
+        "Повтор без новой операции"
+      ],
+      [
+        "action_results",
+        "Дедупликация по bot/result"
+      ],
+      [
+        "actor_ref / external_reference",
+        "Псевдоним / внешняя сверка"
+      ]
+    ],
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "action_requests связывает пользователя, товар, действие, бот, событие и idempotency key. quantity ограничена единицей. actor_ref является bot-scoped псевдонимом пользователя. action_results хранит result_id и body hash. external_reference помогает сверке и не выдаётся в пользовательском статусе."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/apps/api/src/marketob_api/migrations/005_actions.sql"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/api/ACTIONS.md"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Технологии",
+    "title": "Сущности: личный интерфейс",
+    "body": "",
+    "notes": "favorite_state защищает список ревизией. favorites хранит позиции и просмотренные версии. personal_pages хранит layout в JSONB, владельца и ключ создания. shared_templates содержит immutable layout, code, expiry и revocation. Import создаёт самостоятельную страницу и восстанавливает повтор по тому же ключу.",
+    "sources": [
+      "apps/api/src/marketob_api/migrations/007_favorites.sql",
+      "apps/api/src/marketob_api/migrations/008_personal_pages.sql",
+      "apps/api/src/marketob_api/migrations/009_shares.sql"
+    ],
+    "kind": "table",
+    "rows": [
+      [
+        "Таблица",
+        "Данные",
+        "Граница"
+      ],
+      [
+        "favorite_state",
+        "revision пользователя",
+        "Защита порядка"
+      ],
+      [
+        "favorites",
+        "position, seen revisions",
+        "До 100 каналов"
+      ],
+      [
+        "personal_pages",
+        "title, layout, user_id",
+        "20 страниц / 50 блоков"
+      ],
+      [
+        "shared_templates",
+        "code, layout, expires_at",
+        "20 активных ссылок"
+      ]
+    ],
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "favorite_state защищает список ревизией. favorites хранит позиции и просмотренные версии. personal_pages хранит layout в JSONB, владельца и ключ создания. shared_templates содержит immutable layout, code, expiry и revocation. Import создаёт самостоятельную страницу и восстанавливает повтор по тому же ключу."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/apps/api/src/marketob_api/migrations/007_favorites.sql"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/apps/api/src/marketob_api/migrations/008_personal_pages.sql"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/apps/api/src/marketob_api/migrations/009_shares.sql"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Технологии",
+    "title": "Сущности: доставка и эксплуатация",
+    "body": "",
+    "notes": "change_outbox создаётся в транзакции с доменной записью. delivery_state задаёт watermark и retention_floor. event_preferences хранит opt-in. worker_state показывает успешный цикл обслуживания. history_usage поддерживает квоты. server_keys содержит серверный материал подписей и псевдонимов.",
+    "sources": [
+      "apps/api/src/marketob_api/migrations/010_updates.sql",
+      "apps/api/src/marketob_api/migrations/011_operations.sql",
+      "apps/api/src/marketob_api/maintenance.py"
+    ],
+    "kind": "table",
+    "rows": [
+      [
+        "Сущности",
+        "Назначение"
+      ],
+      [
+        "change_outbox / delivery_state",
+        "Подсказки, watermark и floor"
+      ],
+      [
+        "event_preferences",
+        "События, выбранные пользователем"
+      ],
+      [
+        "worker_state / history_usage",
+        "Живость worker и учёт истории"
+      ],
+      [
+        "rate_windows / rate_buckets",
+        "Durable лимиты"
+      ],
+      [
+        "server_keys",
+        "Серверные подписи и HMAC"
+      ]
+    ],
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "change_outbox создаётся в транзакции с доменной записью. delivery_state задаёт watermark и retention_floor. event_preferences хранит opt-in. worker_state показывает успешный цикл обслуживания. history_usage поддерживает квоты. server_keys содержит серверный материал подписей и псевдонимов."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/apps/api/src/marketob_api/migrations/010_updates.sql"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/apps/api/src/marketob_api/migrations/011_operations.sql"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/apps/api/src/marketob_api/maintenance.py"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Технологии",
+    "title": "Основные связи данных",
+    "body": "Workspace владеет ботами и каналами\nЛичный layout ссылается на источники",
+    "notes": "Схема показывает предметные связи, не все физические foreign keys. Layout JSONB содержит channel_id/resource_id. Доступ проверяется динамически. Удаление источника не превращает My Space во владельца содержимого. Заявка сохраняет связь с исходным ботом и пользователем.",
+    "sources": [
+      "apps/api/src/marketob_api/migrations",
+      "docs/api/PERSONAL_PAGES.md"
+    ],
+    "kind": "diagram",
+    "diagram": "entities",
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "Схема показывает предметные связи, не все физические foreign keys. Layout JSONB содержит channel_id/resource_id. Доступ проверяется динамически. Удаление источника не превращает My Space во владельца содержимого. Заявка сохраняет связь с исходным ботом и пользователем."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/apps/api/src/marketob_api/migrations"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/api/PERSONAL_PAGES.md"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Технологии",
+    "title": "Регистрация HTTP-бота",
+    "body": "15 минут на одноразовый обмен\n90 дней для рабочего ключа",
+    "notes": "Owner/Admin создаёт bot и передаёт registration credential сервису по приватному каналу. Бот меняет её на operational key. Потерянный ответ одноразового обмена не позволяет раскрыть старый ключ повторно. Владелец выпускает новую credential/key. Studio напоминает о сроке за 7 дней и при истечении.",
+    "sources": [
+      "docs/api/BOT_REGISTRATION.md",
+      "apps/api/src/marketob_api/web/studio.js"
+    ],
+    "kind": "flow",
+    "nodes": [
+      "POST /v1/bots",
+      "Credential боту",
+      "POST /v1/\nbot-registrations/\nexchange",
+      "Bearer key + scopes"
+    ],
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "Owner/Admin создаёт bot и передаёт registration credential сервису по приватному каналу. Бот меняет её на operational key. Потерянный ответ одноразового обмена не позволяет раскрыть старый ключ повторно. Владелец выпускает новую credential/key. Studio напоминает о сроке за 7 дней и при истечении."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/api/BOT_REGISTRATION.md"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/apps/api/src/marketob_api/web/studio.js"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Технологии",
+    "title": "Приём сообщения",
+    "body": "Валидация перед транзакцией\nSnapshot, receipt и outbox фиксируются вместе",
+    "notes": "Message содержит schema version, message ID, channel и версию ресурса. Валидация отвергает неизвестные поля и неверные типы. Транзакция проверяет ключ и право бота, применяет source revision, пишет snapshot, receipt, историю и outbox. Тот же ID/body возвращает прежний результат. Изменённое body вызывает конфликт.",
+    "sources": [
+      "docs/api/INGESTION.md",
+      "apps/api/src/marketob_api/ingestion.py"
+    ],
+    "kind": "flow",
+    "nodes": [
+      "POST message",
+      "Schema + bot ACL",
+      "DB transaction",
+      "Receipt + revision"
+    ],
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "Message содержит schema version, message ID, channel и версию ресурса. Валидация отвергает неизвестные поля и неверные типы. Транзакция проверяет ключ и право бота, применяет source revision, пишет snapshot, receipt, историю и outbox. Тот же ID/body возвращает прежний результат. Изменённое body вызывает конфликт."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/api/INGESTION.md"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/apps/api/src/marketob_api/ingestion.py"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Технологии",
+    "title": "Публикация и чтение",
+    "body": "template_version отдельно от data_revision\nSnapshot собирается после проверки доступа",
+    "notes": "Publisher сохраняет draft с optimistic version, затем переключает published pointer. Чтение связывает опубликованный layout с текущими source_records. ETag формируется после проверки прав. Недоступная страница не раскрывает частные metadata. Откат создаёт новую template_version.",
+    "sources": [
+      "apps/api/src/marketob_api/channels.py",
+      "docs/api/CHANNELS.md"
+    ],
+    "kind": "flow",
+    "nodes": [
+      "Save draft",
+      "Publish version",
+      "ACL + snapshot",
+      "Web renderer"
+    ],
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "Publisher сохраняет draft с optimistic version, затем переключает published pointer. Чтение связывает опубликованный layout с текущими source_records. ETag формируется после проверки прав. Недоступная страница не раскрывает частные metadata. Откат создаёт новую template_version."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/apps/api/src/marketob_api/channels.py"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/api/CHANNELS.md"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Технологии",
+    "title": "Состояния заявки",
+    "body": "ACK подтверждает приём ботом\nОкончательный результат приходит отдельно",
+    "notes": "queued означает долговечную запись. processing появляется после подтверждения/прогресса. confirmed и failed являются терминальными результатами. unknown требует сверки. cancelled относится к отменённой недоставленной работе. Уже ACKed внешний эффект нельзя автоматически откатить отзывом доступа. Таймаут без ACK составляет 60 секунд, без прогресса после ACK 5 минут. Упрощённая схема показывает основной путь. Unknown также может вернуться в processing после позднего progress. Отмена до ACK возможна при потере эффективного доступа или деактивации аккаунта. Полный контракт переходов описан в ACTIONS.md.",
+    "sources": [
+      "docs/api/ACTIONS.md",
+      "apps/api/src/marketob_api/actions.py"
+    ],
+    "kind": "diagram",
+    "diagram": "actions",
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "queued означает долговечную запись. processing появляется после подтверждения/прогресса. confirmed и failed являются терминальными результатами. unknown требует сверки. cancelled относится к отменённой недоставленной работе. Уже ACKed внешний эффект нельзя автоматически откатить отзывом доступа. Таймаут без ACK составляет 60 секунд, без прогресса после ACK 5 минут. Упрощённая схема показывает основной путь. Unknown также может вернуться в processing после позднего progress. Отмена до ACK возможна при потере эффективного доступа или деактивации аккаунта. Полный контракт переходов описан в ACTIONS.md."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/api/ACTIONS.md"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/apps/api/src/marketob_api/actions.py"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Технологии",
+    "title": "Повторы и неоднозначный ответ",
+    "body": "",
+    "notes": "Повтор сохраняет идентичность операции и тело. Одинаковый ключ не разрешает переписать payload. Боту рекомендуется action_request_id как ключ внешнего эффекта. Exactly-once произвольного внешнего сервиса платформа не обещает. Очередь и результаты переживают рестарт, окончательная сверка остаётся обязанностью бота.",
+    "sources": [
+      "docs/api/ACTIONS.md",
+      "docs/api/INGESTION.md"
+    ],
+    "kind": "table",
+    "rows": [
+      [
+        "Потерян ответ",
+        "Повтор",
+        "Результат"
+      ],
+      [
+        "POST message",
+        "Тот же message_id + body",
+        "Прежний receipt"
+      ],
+      [
+        "POST action",
+        "Тот же ключ + body",
+        "Та же заявка"
+      ],
+      [
+        "POST result",
+        "Тот же result_id + body",
+        "Текущий статус"
+      ],
+      [
+        "Другое тело со старым ID",
+        "Не новая операция",
+        "409 conflict"
+      ],
+      [
+        "Внешний эффект неизвестен",
+        "Сначала сверка",
+        "Без слепого повтора"
+      ]
+    ],
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "Повтор сохраняет идентичность операции и тело. Одинаковый ключ не разрешает переписать payload. Боту рекомендуется action_request_id как ключ внешнего эффекта. Exactly-once произвольного внешнего сервиса платформа не обещает. Очередь и результаты переживают рестарт, окончательная сверка остаётся обязанностью бота."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/api/ACTIONS.md"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/api/INGESTION.md"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Технологии",
+    "title": "Foreground updates",
+    "body": "Polling примерно раз в 2 секунды\nКурсор связан с пользователем и сессией",
+    "notes": "Клиент получает watermark, затем snapshots и polling от начального cursor. Подсказки содержат revisions/invalidation, данные читает разрешённый snapshot. Cursor действует 10 минут. При history gap сервер возвращает 410 resync_required. Клиент заново получает watermark и snapshots. Последовательность доставки после commit защищает от пропусков из-за порядка транзакций.",
+    "sources": [
+      "docs/api/LIVE_UPDATES.md",
+      "apps/api/src/marketob_api/updates.py",
+      "apps/api/src/marketob_api/access_changes.py"
+    ],
+    "kind": "flow",
+    "nodes": [
+      "Watermark",
+      "Snapshots",
+      "GET /updates",
+      "Refetch / resync"
+    ],
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "Клиент получает watermark, затем snapshots и polling от начального cursor. Подсказки содержат revisions/invalidation, данные читает разрешённый snapshot. Cursor действует 10 минут. При history gap сервер возвращает 410 resync_required. Клиент заново получает watermark и snapshots. Последовательность доставки после commit защищает от пропусков из-за порядка транзакций."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/api/LIVE_UPDATES.md"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/apps/api/src/marketob_api/updates.py"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/apps/api/src/marketob_api/access_changes.py"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Технологии",
+    "title": "Отзыв доступа и приватность",
+    "body": "Права проверяет backend\nUI очищает данные и открытые диалоги\nПовтор старой заявки тоже проверяет доступ",
+    "notes": "Отзыв охватывает snapshots, My Space, каталог блоков, фотографии и request status. Replay проходит актуальную авторизацию. UI обрабатывает invalidation при каждом poll: повторный revoke не должен оставить ранее восстановленный блок. Удалённый аккаунт теряет сессии и личные связи. Сохранённые внешние копии не контролируются платформой.",
+    "sources": [
+      "apps/api/src/marketob_api/access_changes.py",
+      "apps/api/src/marketob_api/web/live.js",
+      "docs/api/PRIVACY.md"
+    ],
+    "kind": "text",
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "Отзыв охватывает snapshots, My Space, каталог блоков, фотографии и request status. Replay проходит актуальную авторизацию. UI обрабатывает invalidation при каждом poll: повторный revoke не должен оставить ранее восстановленный блок. Удалённый аккаунт теряет сессии и личные связи. Сохранённые внешние копии не контролируются платформой."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/apps/api/src/marketob_api/access_changes.py"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/apps/api/src/marketob_api/web/live.js"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/api/PRIVACY.md"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Технологии",
+    "title": "Обмен и границы доверия",
+    "body": "Серверный код указывает на immutable layout\nВнутри нет данных источников и bot keys\nПолучатель создаёт независимую страницу",
+    "notes": "Реализация использует 32-символьный непрозрачный code. Первоначальная идея интерфейса, зашитого в код, уточнена: layout хранится на сервере. Import требует тот же сервер и проверяет каждый source. Revoke блокирует новые preview/import, но не удаляет уже созданную независимую копию.",
+    "sources": [
+      "docs/api/SHARING.md",
+      "apps/api/src/marketob_api/sharing.py"
+    ],
+    "kind": "text",
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "Реализация использует 32-символьный непрозрачный code. Первоначальная идея интерфейса, зашитого в код, уточнена: layout хранится на сервере. Import требует тот же сервер и проверяет каждый source. Revoke блокирует новые preview/import, но не удаляет уже созданную независимую копию."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/api/SHARING.md"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/apps/api/src/marketob_api/sharing.py"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Технологии",
+    "title": "Группы HTTP API",
+    "body": "",
+    "notes": "Полный контракт находится в docs/api/PROTOCOL.md и тематических документах. Боту доступны messages, identity, GET events/requests, ACK и result. Пользовательские endpoints используют session/Origin/CSRF. OpenAPI и JSON Schema предназначены для разработчика и ИИ. SDK закрывает типичные повторы и ошибки. Все перечисленные маршруты имеют общий префикс /v1.",
+    "sources": [
+      "docs/api/PROTOCOL.md",
+      "docs/api/QUICKSTART.md"
+    ],
+    "kind": "table",
+    "rows": [
+      [
+        "Область",
+        "Основные маршруты"
+      ],
+      [
+        "Identity / teams",
+        "/auth, /account, /workspaces"
+      ],
+      [
+        "Bot registry",
+        "/bots, /bot-registrations/exchange"
+      ],
+      [
+        "Bot gateway",
+        "/bot/messages, /bot/events, /bot/requests"
+      ],
+      [
+        "Channels / actions",
+        "/channels, /owner/channels, /action-requests"
+      ],
+      [
+        "Personal UI",
+        "/favorites, /personal-pages, /template-imports"
+      ],
+      [
+        "Live",
+        "/updates, /preferences"
+      ]
+    ],
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "Полный контракт находится в docs/api/PROTOCOL.md и тематических документах. Боту доступны messages, identity, GET events/requests, ACK и result. Пользовательские endpoints используют session/Origin/CSRF. OpenAPI и JSON Schema предназначены для разработчика и ИИ. SDK закрывает типичные повторы и ошибки. Все перечисленные маршруты имеют общий префикс /v1."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/api/PROTOCOL.md"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/api/QUICKSTART.md"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Технологии",
+    "title": "Типизированные данные",
+    "body": "news: заголовок, текст, дата, ссылка\nproduct: price, availability, optional image\nchart: ось, серии и числовые значения\nlayout: source, content_type, view, action_ids",
+    "notes": "JSON Schema закрывает неизвестные поля. Максимальный request body 256 KiB. Изображение товара: ограниченный inline PNG до 96 KiB и 512 px на сторону. Бот не передаёт исполняемый HTML/JavaScript или произвольный image URL. Renderer выводит plain text и проверяет ссылки. Примеры сообщений приложены к контрактам.",
+    "sources": [
+      "packages/contracts/src/contracts/schemas.json",
+      "packages/contracts/src/contracts/examples/cases.json",
+      "docs/api/PRODUCT_IMAGES.md"
+    ],
+    "kind": "text",
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "JSON Schema закрывает неизвестные поля. Максимальный request body 256 KiB. Изображение товара: ограниченный inline PNG до 96 KiB и 512 px на сторону. Бот не передаёт исполняемый HTML/JavaScript или произвольный image URL. Renderer выводит plain text и проверяет ссылки. Примеры сообщений приложены к контрактам."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/packages/contracts/src/contracts/schemas.json"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/packages/contracts/src/contracts/examples/cases.json"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/api/PRODUCT_IMAGES.md"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Технологии",
+    "title": "Хранение и очистка",
+    "body": "",
+    "notes": "Текущий snapshot живёт до явного удаления. История приёма не является вечным архивом. Неразрешённые действия и их защита от повторов не исчезают только по возрасту. Outbox очищается с сохранением монотонного floor, чтобы старый клиент выполнял resync. Ротация backup относится к эксплуатации.",
+    "sources": [
+      "docs/api/INGESTION.md",
+      "docs/api/ACTIONS.md",
+      "docs/adr/0015-operations-capacity.md"
+    ],
+    "kind": "table",
+    "rows": [
+      [
+        "Данные",
+        "Политика"
+      ],
+      [
+        "Текущий source record",
+        "До удаления / tombstone"
+      ],
+      [
+        "Ingest history / message receipts",
+        "30 дней"
+      ],
+      [
+        "Terminal actions / results",
+        "30 дней"
+      ],
+      [
+        "Неразрешённые заявки",
+        "До разрешения / reconciliation"
+      ],
+      [
+        "Live cursor",
+        "10 минут, затем resync"
+      ],
+      [
+        "Audit / daily backups",
+        "90 дней / 7 дневных копий"
+      ]
+    ],
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "Текущий snapshot живёт до явного удаления. История приёма не является вечным архивом. Неразрешённые действия и их защита от повторов не исчезают только по возрасту. Outbox очищается с сохранением монотонного floor, чтобы старый клиент выполнял resync. Ротация backup относится к эксплуатации."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/api/INGESTION.md"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/api/ACTIONS.md"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/adr/0015-operations-capacity.md"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Технологии",
+    "title": "Защитные механизмы",
+    "body": "Origin и CSRF для браузера\nHttpOnly, SameSite и Secure по HTTPS\nОтдельные bot scopes и отзыв ключей\nPlain text, payload limits и no-store",
+    "notes": "Backend является границей доверия. Сессии истекают через 24 часа. Runtime не содержит тестовую среду или глобальный build installer. Raw credential выдаётся один раз. Логи не содержат Authorization и raw payload. Проверки не являются утверждением об отсутствии всех будущих уязвимостей.",
+    "sources": [
+      "docs/api/IDENTITY.md",
+      "docs/api/BOT_REGISTRATION.md",
+      "apps/api/src/marketob_api/transport.py",
+      "docs/tasks/PM-023.md"
+    ],
+    "kind": "text",
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "Backend является границей доверия. Сессии истекают через 24 часа. Runtime не содержит тестовую среду или глобальный build installer. Raw credential выдаётся один раз. Логи не содержат Authorization и raw payload. Проверки не являются утверждением об отсутствии всех будущих уязвимостей."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/api/IDENTITY.md"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/api/BOT_REGISTRATION.md"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/apps/api/src/marketob_api/transport.py"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/tasks/PM-023.md"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Технологии",
+    "title": "Миграции, резервирование и запуск",
+    "body": "11 последовательных SQL-миграций\nReadiness и состояние worker\nBackup с проверкой целостности\nRestore в отдельную новую БД",
+    "notes": "Readiness требует корректной схемы и доступной БД. Backup содержит версии и контрольные суммы. Восстановление проверено отдельно с последующим Web/HTTPS сценарием. Тестовые Docker projects и volumes имеют свои имена и удаляются. Рабочие данные не используются как демонстрационный набор.",
+    "sources": [
+      "apps/api/src/marketob_api/migrations",
+      "scripts/backup.py",
+      "docs/setup/CURRENT_DELIVERY.md",
+      "docs/task-results/assets/PM-023/go-build-20261124/ci.json"
+    ],
+    "kind": "text",
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "Readiness требует корректной схемы и доступной БД. Backup содержит версии и контрольные суммы. Восстановление проверено отдельно с последующим Web/HTTPS сценарием. Тестовые Docker projects и volumes имеют свои имена и удаляются. Рабочие данные не используются как демонстрационный набор."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/apps/api/src/marketob_api/migrations"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/scripts/backup.py"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/setup/CURRENT_DELIVERY.md"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/task-results/assets/PM-023/go-build-20261124/ci.json"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Технологии",
+    "title": "Исходники и воспроизводимость",
+    "body": "Apache-2.0 для собственного кода\nNotices связаны с image IDs\nПроверена замена C-драйвера\nCaddy/gosu пересобраны без сети",
+    "notes": "Собраны 95 Debian source versions, 30 runtime PyPI sdists, CPython и Go inputs. Caddy/gosu совпали побайтно при offline сборке; замена C-драйвера проверена. 3 декабря добавлены пять jsonschema workspace manifests и три Linux source graphs. Producer native binary provenance, четыре Alpine attribution gaps и полный rebuild/bootstrap остаются открытыми.",
+    "sources": [
+      "docs/licensing/DISTRIBUTION.md",
+      "docs/licensing/GO_REBUILD.md",
+      "docs/setup/DOCKER_KIT.md"
+    ],
+    "kind": "text",
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "Собраны 95 Debian source versions, 30 runtime PyPI sdists, CPython и Go inputs. Caddy/gosu совпали побайтно при offline сборке; замена C-драйвера проверена. 3 декабря добавлены пять jsonschema workspace manifests и три Linux source graphs. Producer native binary provenance, четыре Alpine attribution gaps и полный rebuild/bootstrap остаются открытыми."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/licensing/DISTRIBUTION.md"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/licensing/GO_REBUILD.md"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/setup/DOCKER_KIT.md"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Технологии",
+    "title": "Доказательства проверок",
+    "body": "584 различных Python-теста\n69 браузерных сценариев\nВсе четыре задания CI прошли\nDocker, HTTPS/HTTP2, backup и restore",
+    "notes": "CI 47027729638 на 0f4e1c9, 3 декабря 2026. 473 unit + 111 integration = 584 различных Python-теста. Windows отдельно 471 pass и 2 Linux-only skips, это не дополнительные уникальные тесты. Browser acceptance проверяет 69 сценариев. Новая проверка workspace sources прошла на обеих ОС. Полный L2, Android и личная приёмка этим не заменяются.",
+    "sources": [
+      "https://github.com/Villentretermert/ProjectMarket/actions/runs/47027729638",
+      "docs/task-results/REMAINING-20261203.md"
+    ],
+    "kind": "stat",
+    "stat": "584 + 69",
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "CI 47027729638 на 0f4e1c9, 3 декабря 2026. 473 unit + 111 integration = 584 различных Python-теста. Windows отдельно 471 pass и 2 Linux-only skips, это не дополнительные уникальные тесты. Browser acceptance проверяет 69 сценариев. Новая проверка workspace sources прошла на обеих ОС. Полный L2, Android и личная приёмка этим не заменяются."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/actions/runs/47027729638"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/task-results/REMAINING-20261203.md"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Технологии",
+    "title": "Лимиты и масштабирование",
+    "body": "1 000 ingest/min aggregate по умолчанию\n60 ingest/min на бота\n30 actions/min на пользователя\nПолный L2 и аппаратный профиль открыты",
+    "notes": "Лимиты являются настройками защиты, а не измеренной пропускной способностью. 429 сообщает Retry-After. Бот использует backoff и прежнюю идентичность запроса. PostgreSQL/outbox выбран для пилота. Redis/Kafka не обязательны. Масштабирование следует начинать с измерений пулов, DB contention, backlog и UI latency.",
+    "sources": [
+      "docs/api/PROTOCOL.md",
+      "apps/api/src/marketob_api/config.py",
+      "docs/adr/0015-operations-capacity.md"
+    ],
+    "kind": "text",
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "Лимиты являются настройками защиты, а не измеренной пропускной способностью. 429 сообщает Retry-After. Бот использует backoff и прежнюю идентичность запроса. PostgreSQL/outbox выбран для пилота. Redis/Kafka не обязательны. Масштабирование следует начинать с измерений пулов, DB contention, backlog и UI latency."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/api/PROTOCOL.md"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/apps/api/src/marketob_api/config.py"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/adr/0015-operations-capacity.md"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Технологии",
+    "title": "Android и дальнейшие клиенты",
+    "body": "Web runtime можно использовать повторно\nCapacitor и widget bridge подготовлены\nAPK/AAB и устройство не проверены\niOS и Windows следуют после пилота",
+    "notes": "Android требует SDK-лицензии, сборки, установки по USB и проверки настоящего launcher. Отдельно проверяются cold start, виджет, переход по ссылке, logout/revoke и очистка кеша. Java/XML исходники не считаются готовой функцией. Google/Firebase и push-provider требуют отдельной настройки.",
+    "sources": [
+      "docs/adr/0001-client-stack.md",
+      "docs/tasks/PM-019.md",
+      "docs/tasks/PM-020.md",
+      "docs/tasks/PM-025.md",
+      "docs/tasks/PM-027.md"
+    ],
+    "kind": "text",
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "Android требует SDK-лицензии, сборки, установки по USB и проверки настоящего launcher. Отдельно проверяются cold start, виджет, переход по ссылке, logout/revoke и очистка кеша. Java/XML исходники не считаются готовой функцией. Google/Firebase и push-provider требуют отдельной настройки."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/adr/0001-client-stack.md"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/tasks/PM-019.md"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/tasks/PM-020.md"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/tasks/PM-025.md"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/tasks/PM-027.md"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Технологии",
+    "title": "Открытые риски и зависимости",
+    "body": "",
+    "notes": "Список помогает принять следующий этап, не объявляя релиз готовым. Нагрузочная цель не закрывается smoke. Магазинам нужны настоящие сборки и материалы Data Safety. Облако требует решения региона, бюджета, домена, TLS и эксплуатации. Внешний бот отвечает за устойчивость своих бизнес-эффектов.",
+    "sources": [
+      "docs/STATUS.md",
+      "docs/tasks/PM-022.md",
+      "docs/tasks/PM-023.md",
+      "third_party/delivery-schema-20261109/GAPS.md"
+    ],
+    "kind": "table",
+    "rows": [
+      [
+        "Область",
+        "Что требуется"
+      ],
+      [
+        "Продуктовая приёмка",
+        "Личный сценарий и первые B2C"
+      ],
+      [
+        "Нагрузка",
+        "L2 на свободном компьютере"
+      ],
+      [
+        "Мобильная платформа",
+        "Сборка, телефон, launcher widget"
+      ],
+      [
+        "Облако / identity",
+        "Инфраструктура, Google, push"
+      ],
+      [
+        "Исходная поставка",
+        "Attribution, producer linkage, rebuild"
+      ],
+      [
+        "Релиз",
+        "Полная PM-023/024, контрольные точки"
+      ]
+    ],
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "Список помогает принять следующий этап, не объявляя релиз готовым. Нагрузочная цель не закрывается smoke. Магазинам нужны настоящие сборки и материалы Data Safety. Облако требует решения региона, бюджета, домена, TLS и эксплуатации. Внешний бот отвечает за устойчивость своих бизнес-эффектов."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/STATUS.md"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/tasks/PM-022.md"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/tasks/PM-023.md"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/third_party/delivery-schema-20261109/GAPS.md"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Технологии",
+    "title": "Linux source graphs восстановлены",
+    "body": "Официальный release → недостающие manifests\nИсходные Cargo.lock остались неизменными\n179 / 86 / 18 пакетов в трёх выборках\nЭто разрешение исходников, не link map",
+    "notes": "Пять manifests восстановлены из официального jsonschema commit. 859 файлов идентичны sdist; три отличия и 14 отсутствующих путей задокументированы. Два Cargo.toml отличаются только README. 450 crate archives и Rust/Cargo/std проверены до выполнения. Graph получен в контейнере без сети, capabilities и подключения рабочих данных. Повтор совпал; build scripts не запускались.",
+    "sources": [
+      "docs/licensing/NATIVE_WORKSPACE.md",
+      "scripts/workspace_sources.py",
+      "scripts/native_graph.py"
+    ],
+    "kind": "text",
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "Пять manifests восстановлены из официального jsonschema commit. 859 файлов идентичны sdist; три отличия и 14 отсутствующих путей задокументированы. Два Cargo.toml отличаются только README. 450 crate archives и Rust/Cargo/std проверены до выполнения. Graph получен в контейнере без сети, capabilities и подключения рабочих данных. Повтор совпал; build scripts не запускались."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/licensing/NATIVE_WORKSPACE.md"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/scripts/workspace_sources.py"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/scripts/native_graph.py"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Технологии",
+    "title": "Единый проверяемый комплект",
+    "body": "",
+    "notes": "Семь компонентов не переписывают исторические доказательства. 633 файла, 2 386 851 295 байт. Полный manifest SHA закреплён публичной квитанцией. Внутри нет БД, аккаунтов или bot keys владельца. Coverage partial явно перечисляет открытые вопросы. Архивы образов включены; компиляторный Go image передаётся отдельно.",
+    "sources": [
+      "docs/setup/HANDOFF_20261203.md",
+      "docs/task-results/assets/PM-024/handoff-20261203/receipt.json"
+    ],
+    "kind": "table",
+    "rows": [
+      [
+        "Компоненты",
+        "Что получает оператор"
+      ],
+      [
+        "Docker",
+        "4 образа, Compose, source kit"
+      ],
+      [
+        "Python / CPython",
+        "30 sdists, CPython source, verifiers"
+      ],
+      [
+        "Go",
+        "Inputs, compiler/source bindings"
+      ],
+      [
+        "Alpine / workspace",
+        "Notices, manifests, review evidence"
+      ],
+      [
+        "Native Linux",
+        "Проверенные inputs и три graphs"
+      ]
+    ],
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "Семь компонентов не переписывают исторические доказательства. 633 файла, 2 386 851 295 байт. Полный manifest SHA закреплён публичной квитанцией. Внутри нет БД, аккаунтов или bot keys владельца. Coverage partial явно перечисляет открытые вопросы. Архивы образов включены; компиляторный Go image передаётся отдельно."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/setup/HANDOFF_20261203.md"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/task-results/assets/PM-024/handoff-20261203/receipt.json"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Технологии",
+    "title": "Проверено 3 декабря",
+    "body": "Windows + Linux: 633 файла совпали\nРабочий Web: вход, My Space, Live\nСуществующие layouts сохранились\nИзолированное видео: 1 confirmed-заявка",
+    "notes": "HTTP/HTTPS live/ready/app дали 200, CA проверен, четыре сервиса healthy, оба бота возобновлены. Первый compose up пересоздал db/proxy с прежними volumes и images; последующий no-recreate сохранил контейнеры. Browser check не создавал заявок в рабочей базе. Временная база записи содержала ровно одну подтверждённую заявку и была удалена.",
+    "sources": [
+      "docs/task-results/assets/PM-024/handoff-20261203/runtime.json",
+      "docs/reviews/PROJECT-2026-12-03/release.json"
+    ],
+    "kind": "text",
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "HTTP/HTTPS live/ready/app дали 200, CA проверен, четыре сервиса healthy, оба бота возобновлены. Первый compose up пересоздал db/proxy с прежними volumes и images; последующий no-recreate сохранил контейнеры. Browser check не создавал заявок в рабочей базе. Временная база записи содержала ровно одну подтверждённую заявку и была удалена."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/task-results/assets/PM-024/handoff-20261203/runtime.json"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/reviews/PROJECT-2026-12-03/release.json"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Передача",
+    "title": "04  Передача владельцу",
+    "body": "Как начать пользоваться\nЧто остаётся за вами и за разработкой",
+    "notes": "Операционные шаги отделены от инженерных доказательств. Отсрочки не отменяются автоматически завершением презентации.",
+    "sources": [
+      "docs/REMAINING.md"
+    ],
+    "kind": "section",
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "Операционные шаги отделены от инженерных доказательств. Отсрочки не отменяются автоматически завершением презентации."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/REMAINING.md"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Передача",
+    "title": "Первые 10 минут в MarkeTOB",
+    "body": "Открыть локальный Web и My Space\nДобавить блок, сменить вид, проверить Undo\nОтправить одну тестовую заявку\nПроверить обмен и записать замечания Studio",
+    "notes": "URL: http://127.0.0.1:19000/app/. После перезагрузки из корня проекта: scripts/start_local_pilot.ps1. Аккаунт ранее передан владельцу; секреты не входят в презентацию. Новые аккаунты не получают закрытые источники автоматически. Выдача доступа выполняется через Studio. Начальная инструкция — START_HERE.",
+    "sources": [
+      "docs/setup/START_HERE.md",
+      "scripts/start_local_pilot.ps1"
+    ],
+    "kind": "text",
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "URL: http://127.0.0.1:19000/app/. После перезагрузки из корня проекта: scripts/start_local_pilot.ps1. Аккаунт ранее передан владельцу; секреты не входят в презентацию. Новые аккаунты не получают закрытые источники автоматически. Выдача доступа выполняется через Studio. Начальная инструкция — START_HERE."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/setup/START_HERE.md"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/scripts/start_local_pilot.ps1"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Передача",
+    "title": "Что требуется от владельца",
+    "body": "",
+    "notes": "Личная проверка нужна сейчас для обратной связи. Android, полный L2 и новый сервер сохраняют прежние отсрочки: их можно возобновить отдельно. Google/Firebase не нужен текущему username/password Web-пилоту. Не отправляйте ключи и пароли в ответы на презентацию.",
+    "sources": [
+      "docs/REMAINING.md"
+    ],
+    "kind": "table",
+    "rows": [
+      [
+        "Область",
+        "Ваше действие"
+      ],
+      [
+        "Продукт",
+        "Пройти My Space, заявку и Studio"
+      ],
+      [
+        "Android",
+        "Возобновить SDK, подключить телефон"
+      ],
+      [
+        "Нагрузка",
+        "Выделить свободный компьютер на L2"
+      ],
+      [
+        "Другой сервер",
+        "Хост, доступ, роли и offhost backup"
+      ],
+      [
+        "Google / облако",
+        "Вернуться после локальной приёмки"
+      ]
+    ],
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "Личная проверка нужна сейчас для обратной связи. Android, полный L2 и новый сервер сохраняют прежние отсрочки: их можно возобновить отдельно. Google/Firebase не нужен текущему username/password Web-пилоту. Не отправляйте ключи и пароли в ответы на презентацию."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/REMAINING.md"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Передача",
+    "title": "Инженерные остатки остаются открыты",
+    "body": "Четыре Alpine package attribution gaps\nТочные producer native flags и linkage\nПолная image/native пересборка и bootstrap\nФинальная приёмка PM-023/024",
+    "notes": "Эти пункты не перекладываются на владельца. Публичные источники пока не доказали все утверждения о происхождении бинарников. Потребуются upstream evidence или отдельная собственная сборка с приёмкой. Текущие PASS проверяют заявленный локальный объём. Полные задачи и gates не закрываются презентацией.",
+    "sources": [
+      "docs/REMAINING.md",
+      "docs/licensing/NATIVE_WORKSPACE.md"
+    ],
+    "kind": "text",
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "Эти пункты не перекладываются на владельца. Публичные источники пока не доказали все утверждения о происхождении бинарников. Потребуются upstream evidence или отдельная собственная сборка с приёмкой. Текущие PASS проверяют заявленный локальный объём. Полные задачи и gates не закрываются презентацией."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/REMAINING.md"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/licensing/NATIVE_WORKSPACE.md"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Передача",
+    "title": "Видеодемонстрация",
+    "body": "Настоящие Web, API и два Python-бота\nТестовые товары и RSS\n23 шага с русскими пояснениями\nОтдельная демонстрационная среда",
+    "notes": "Видео показывает каналы, Favorites, каталог блоков, My Space, Card, reorder, Undo, заявку и Confirmed. Затем Sharing, Events, privacy и Studio/команда/ключи без раскрытия секретов. Русские пояснения являются наложением видеоруководства, а не частью английского интерфейса.",
+    "sources": [
+      "docs/reviews/PROJECT-2026-12-03/result.json",
+      "docs/reviews/PROJECT-2026-12-03/release.json"
+    ],
+    "kind": "text",
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "Видео показывает каналы, Favorites, каталог блоков, My Space, Card, reorder, Undo, заявку и Confirmed. Затем Sharing, Events, privacy и Studio/команда/ключи без раскрытия секретов. Русские пояснения являются наложением видеоруководства, а не частью английского интерфейса."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/reviews/PROJECT-2026-12-03/result.json"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/reviews/PROJECT-2026-12-03/release.json"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Передача",
+    "title": "Рекомендуемый следующий порядок",
+    "body": "Пройти личный My Space\nПолучить обратную связь B2C\nВернуться к отложенному L2\nСогласовать Android и внешний пилот",
+    "notes": "Отсрочки владельца сохраняются. Публичный разбор Alpine завершён с четырьмя остающимися gaps; проверка graph не закрывает native binary provenance. Следующие продуктовые решения опираются на личную проверку. Этот дополнительный обзор не заменяет G05 и не увеличивает 19/24.",
+    "sources": [
+      "docs/REMAINING.md",
+      "docs/WORKING_AGREEMENT.md"
+    ],
+    "kind": "text",
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "Отсрочки владельца сохраняются. Публичный разбор Alpine завершён с четырьмя остающимися gaps; проверка graph не закрывает native binary provenance. Следующие продуктовые решения опираются на личную проверку. Этот дополнительный обзор не заменяет G05 и не увеличивает 19/24."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/REMAINING.md"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/WORKING_AGREEMENT.md"
+        ]
+      }
+    ]
+  },
+  {
+    "section": "Передача",
+    "title": "Материалы проекта",
+    "body": "GitHub: ProjectMarket, issue #40\nНачало: START_HERE\nПеренос: HANDOFF_20261203\nОстаток и роли: REMAINING",
+    "notes": "Конспект, экраны, видео и источники сохранены в docs/reviews/PROJECT-2026-12-03. Большой bundle остаётся локальным, публичная квитанция закрепляет его состав. Презентация сохранена в Spaces; PPTX можно скачать из просмотрщика. Текущий пакет связан с issue #40.",
+    "sources": [
+      "https://github.com/Villentretermert/ProjectMarket/issues/40",
+      "docs/setup/START_HERE.md",
+      "docs/setup/HANDOFF_20261203.md",
+      "docs/REMAINING.md"
+    ],
+    "kind": "text",
+    "noteParagraphs": [
+      {
+        "runs": [
+          {
+            "run": "Notes",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "Конспект, экраны, видео и источники сохранены в docs/reviews/PROJECT-2026-12-03. Большой bundle остаётся локальным, публичная квитанция закрепляет его состав. Презентация сохранена в Spaces; PPTX можно скачать из просмотрщика. Текущий пакет связан с issue #40."
+        ]
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": []
+      },
+      {
+        "runs": [
+          {
+            "run": "Sources",
+            "textStyle": {
+              "bold": true
+            }
+          }
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/issues/40"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/setup/START_HERE.md"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/setup/HANDOFF_20261203.md"
+        ]
+      },
+      {
+        "bulletCharacter": "•",
+        "marginLeft": 228600,
+        "indent": -114300,
+        "spaceAfter": 0,
+        "runs": [
+          "https://github.com/Villentretermert/ProjectMarket/blob/0f4e1c9809a28f723701fca18b8f0552c10098dd/docs/REMAINING.md"
+        ]
+      }
+    ]
+  }
+]
